@@ -20,10 +20,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '689'
-ht-degree: 64%
+ht-degree: 63%
 ---
 # Web サイトへの [!DNL Munchkin] トラッキングコードの追加 {#add-munchkin-tracking-code-to-your-website}
 
@@ -41,15 +41,13 @@ Marketo のカスタム JavaScript トラッキングコード（[!DNL Munchkin]
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
-
 1. 「**[!UICONTROL Munchkin]**」をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
 
 1. **[!UICONTROL トラッキングコードタイプ]**&#x200B;は「**[!UICONTROL 非同期]**」を選択します。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
 
    >[!NOTE]
    >
@@ -57,7 +55,7 @@ Marketo のカスタム JavaScript トラッキングコード（[!DNL Munchkin]
 
 1. JavaScriptのトラッキングコードをコピーして、web サイトに追加します。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
 
    >[!CAUTION]
    >
@@ -69,8 +67,6 @@ Marketo のカスタム JavaScript トラッキングコード（[!DNL Munchkin]
 
    最適な結果を得るには、非同期 [!DNL Munchkin] コードを使用して、ページの `<head>` 要素内に配置します。 簡易コード（推奨しません）を使用する場合は、`</body>` タグの直前に貼りつけます。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
-
    >[!TIP]
    >
    >トラフィック量が多いサイト（月に数十万回の訪問）の場合は、匿名のユーザーを追跡しないことを選択することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/javascriptapi/leadtracking/lead-tracking){target="_blank"}
@@ -81,35 +77,27 @@ Marketo アカウントでワークスペースを使用している場合は、
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
-
 1. 「**[!UICONTROL Munchkin]**」をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
 
-1. トラッキングする web ページに適したワークスペースを選択します。
+1. トラッキングする web ページに適したワークスペースを選択します。 **[!UICONTROL トラッキングコードタイプ]**&#x200B;の場合、**[!UICONTROL 非同期]**&#x200B;を選択します。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
 
    >[!NOTE]
    >
    >特別なワークスペース [!DNL Munchkin] コードを使用しない場合、アカウントの設定時に作成された既定のパーティションにユーザーが割り当てられます。 既定では&#39;[!UICONTROL Default]&#39;という名前になっていますが、この名前は変更されている可能性があります。
 
-1. **[!UICONTROL トラッキングコードタイプ]**&#x200B;は「**[!UICONTROL 非同期]**」を選択します。
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
-
 1. JavaScriptのトラッキングコードをコピーして、web サイトに追加します。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
 
    >[!CAUTION]
    >
    >このスクリーンショットに示されているコードは使用しないでください。アカウントに表示される一意のコードを使用する必要があります。
 
 1. Web ページでトラッキングコードを貼り付ける場所は、`<head>` 要素内です。 このページにアクセスする新しいユーザーがこのパーティションに割り当てられます。
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
    >[!CAUTION]
    >
@@ -135,23 +123,27 @@ Marketo アカウントでワークスペースを使用している場合は、
 
 1. [!DNL My Marketo] で、「**[!UICONTROL 分析]**」タイルをクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
 
 1. 「**[!UICONTROL Web ページアクティビティ]**」をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-13.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
 
-1. 「**[!UICONTROL セットアップ]**」タブをクリックし、「**[!UICONTROL アクティビティソース]**」をダブルクリックします。
+1. 「**[!UICONTROL 設定]**」タブをクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-14.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
+
+1. 「**[!UICONTROL アクティビティソース]**」をダブルクリックします。
+
+   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
 
 1. [!UICONTROL アクティビティソース]を「**[!UICONTROL 匿名の訪問者（ISP を含む）]**」に変更し、「**[!UICONTROL 適用]**」をクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-15.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
 1. 「**[!UICONTROL レポート]**」タブをクリックします。
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-16.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
 
    >[!NOTE]
    >

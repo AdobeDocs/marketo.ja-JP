@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 88%
@@ -39,23 +39,21 @@ Marketo は、[!DNL GoToWebinar] の登録と出席を管理します。
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
-
 1. **[!UICONTROL LaunchPoint]** をクリックします。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
 
 1. 「**[!UICONTROL 新規]**」と「**[!UICONTROL 新規サービス]**」を選択します。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
 
 1. **[!UICONTROL 表示名]**&#x200B;を入力します。 「**[!UICONTROL サービス]**」で、「**[!UICONTROL GoToWebinar]**」を選択します。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
 
 1. 「**[!UICONTROL GoToWebinar にログイン]**」をクリックします。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
 
    >[!NOTE]
    >
@@ -63,15 +61,11 @@ Marketo は、[!DNL GoToWebinar] の登録と出席を管理します。
 
 1. [!DNL GoToWebinar] のログインポップアップウィンドウで、**[!UICONTROL GoToWebinar]** のメールとパスワードを入力して、「**[!UICONTROL ログイン]**」をクリックします。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-6.png)
-
 1. ウィンドウが閉じたら、「**[!UICONTROL 作成]**」をクリックします。
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-7.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
 
 1. **[!UICONTROL GoToWebinar]** アカウントが Marketo と同期されました。
-
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-8.png)
 
 >[!CAUTION]
 >
