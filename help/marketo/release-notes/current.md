@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # リリースノート：2026年11月 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
    <td><strong>個人レベルでの電子メールトラッキング </strong>：個人レベルの電子メールトラッキングの上書きにより、個人の電子メールの開封とクリックのトラッキングを制御できます。同意とプライバシーの要件をサポートします。</td>
    <td>リリース</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">個人レベルでのメール追跡</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>観察可能性スキル </strong>:Marketo Engage環境でのアクティビティを理解するために、平易な言葉で質問します（例：人物のフィールドが変更された理由、キャンペーンがアクションを実行した理由や実行しなかった理由）。</td>
+   <td>リリース</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">監視</a></td>
   </tr>
   <tr>
    <td> </td>

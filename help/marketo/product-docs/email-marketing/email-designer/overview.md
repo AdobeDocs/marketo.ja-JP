@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: メールDesignerとそのドラッグ&ドロップエディターについて説明します。 Marketo Engageでメールテンプレートを作成およびカスタマイズし、生産性を向上できます。
-title: 概要
+description: メールDesignerのドラッグ&ドロップインターフェイス、すぐに使えるテンプレート、モジュール、ブランドテーマに加えて、アクセスする方法や今すぐ始める方法をご紹介します。
+title: メールデザイナー - 概要
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '682'
-ht-degree: 89%
+source-wordcount: '680'
+ht-degree: 36%
 ---
-# メールデザイナーの概要 {#overview}
+# メールデザイナー - 概要 {#overview}
 
-新しい Adobe Marketo Engage E メールデザイナーへようこそ。
-
-メールデザイナーは、Marketo Engage の最新のイノベーションです。視覚的なドラッグ＆ドロップエディターと標準テンプレートを提供することで、生産性と効率性を向上させるために改良されたメールとメールテンプレートの作成エクスペリエンスを実現します。 ベンダーに費用をかけずに、カスタマイズされたメールテンプレートを簡単に作成できます。
+E メール Designerは、従来のE メールエディターに代わる最新の機能を提供します。ドラッグ&amp;ドロップ操作で使える視覚的なインターフェイスと、すぐに使える標準テンプレートを使用して、生産性と効率性を向上できます。 また、外部ベンダーに費用をかけることなく、自社でメールテンプレートを作成してカスタマイズすることもできます。
 
 ## アクセス方法 {#how-to-access}
 
 +++E メールデザイナーへのアクセス方法を確認します。
 
-新しいメールデザイナーにアクセスするには、Marketo Engage サブスクリプションを [Adobe Identity Management システム（IMS）](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 まだ移行しておらず、迅速な対応をリクエストする場合は、アドビのアカウントチーム（担当のアカウントマネージャー）または [Marketo サポート](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
+Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
 
 ### ユーザの追加 {#add-users}
 
@@ -71,43 +69,45 @@ ht-degree: 89%
 
 ### はじめに {#getting-started}
 
-* [メールオーサリング](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}：新しいエディターでメールを作成、デザイン、参照する方法について説明します。
+[電子メール作成](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}の記事には、開始するために必要なすべての情報が含まれています。 E メール Designerでメールを作成、デザイン、参照する方法を説明します。
 
-* [メールテンプレートオーサリング](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：新しいエディターでメールテンプレートを作成、デザイン、アクセスする方法について説明します。
+**その他の役立つ入門ガイド**
+
+* [電子メールテンプレートのオーサリング &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：電子メールDesignerで電子メールテンプレートを作成、デザイン、アクセスする方法について説明します。
 
 * [フラグメント](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}：メールおよびメールテンプレートの再利用可能なコンポーネントとしてビジュアルコンテンツフラグメントを作成および使用する方法について説明します。
 
-### 新機能 {#new-features}
+### 最新機能 {#latest-features}
 
-* [画像から HTML へのコンバーター](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：あるメールの互換 PNG／JPEG 画像ファイルをアップロードすると、HTML へと自動的に変換され、新しい E メールデザイナーできるようになります。
+* [&#x200B; モジュール &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: モジュールのライブラリにアクセスします。メールの組み立てを高速化し、コミュニケーション全体でデザインの一貫性を促進するように設計された、すぐに使用できる完全に構造化されたコンテンツブロックです。
+
+* [画像からHTMLへのコンバーター](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：電子メールの準拠したPNG/JPEG画像ファイルをアップロードすると、電子メールのDesignerで使用するために自動的にHTMLに変換されます。
 
 * [ブランドテーマ](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}：Marketo Engage 内でブランドテーマを定義します。 ブランドの一貫性を確保するために、メールテンプレートやその他のメールアセットをまたいでスタイル設定を再利用および適用できます。
 
-* [テンプレートインポーター](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：クラシックメールエディターからメールテンプレートを読み込んで、デザインスタジオの新しい E メールデザイナーと互換性のあるテンプレートを作成します。
-
-* [条件付きコンテンツ](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"}：新しい E メールデザイナーのパリティ機能により、トークン以外でもメールのパーソナライゼーションを実現できます。
+* [&#x200B; テンプレートインポーター](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：従来のメールエディターからメールテンプレートを読み込んで、Design StudioのEmail Designerと互換性のあるテンプレートを作成します。
 
 ## よくある質問 {#faq}
 
-**従来の電子メールエディターはいつ廃止されますか？**
+**従来のメールエディターはいつ廃止されますか？**
 
-クラシックエディターは最終的には非推奨になりますが、現時点では特定の日付はありません。 ただし、非推奨化の前に&#x200B;_か月_&#x200B;か月の通知が行われます。
+従来のメールエディターは最終的には非推奨になりますが、現時点では特定の日付はありません。 非推奨化の前に&#x200B;_か月_&#x200B;か月の通知が行われます。
 
-**新しいメールデザイナーのメールは、どのプログラムで使用できますか？**
+**Designerの電子メールを使用できるプログラムはどれですか？**
 
-新しい E メールデザイナーで作成したメールは、すべてのプログラムで利用できます（唯一の例外はインタラクティブウェビナープログラムです）。 クローン作成も使用できます。
+E メール Designerの電子メールは、すべてのプログラム（インタラクティブウェビナープログラムを除く）からアクセスできます。 クローン作成も使用できます。
 
-**既存のメールテンプレートは新しいデザイナーで機能しますか？**
+**従来のエディターのメールテンプレートは、メールDesignerで機能しますか？**
 
-はい、ただし[読み込む必要](/help/marketo/product-docs/email-marketing/email-designer/import-template.md)があります。
+最初に読み込む必要があります。 [方法についてはこちらを参照してください](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}。
 
-**新しいデザイナーアセットを別のプログラムに簡単に移動できますか？**
+**メール Designer アセットを別のプログラムに簡単に移動できますか？**
 
-はい。
+はい、あります。
 
-**新しいメールデザイナーでは API 経由でアセットを編集できますか？**
+**電子メール DesignerのAPIを介してアセットを編集できますか？**
 
-現時点では、API 経由で編集されているアセットは、新しいメールデザイナーではサポートされていません。
+現時点では、Email DesignerはAPI経由でのアセットの編集をサポートしていません。
 
 **ブランディング（フォント、ロゴ、カラー）を適用する方法はありますか？**
 
@@ -115,20 +115,20 @@ ht-degree: 89%
 
 **テンプレートのモジュールを作成すると、よりカスタマイズ可能で拡張性が高くなりますか？**
 
-WYSIWYGのエディターは、より詳細にカスタマイズできます。
+はい、WYSIWYGのエディターを使えば、モジュールのカスタマイズがさらに容易になります。
 
-**新しいデザイナーでは、メールテンプレートの作成プロセスはどのように機能しますか？ これは WYSIWYG ですか？または HTML の知識が必要ですか？**
+**電子メール Designerでの電子メールテンプレート作成プロセスの仕組み これは WYSIWYG ですか？または HTML の知識が必要ですか？**
 
-これは WYSIWYG です。HTML の知識は必要ありません。 E メールデザイナーでテンプレートを簡単に作成できるので、外部の web 開発者の必要性が軽減されます。 ただし、CSS を更新し、HTML 経由で個々のセクションを編集するオプションは引き続きあります。
+これは WYSIWYG です。HTML の知識は必要ありません。 メールDesignerでは、テンプレートを簡単に作成できるため、外部のweb開発者の必要性を減らすことができます。 ただし、CSS を更新し、HTML 経由で個々のセクションを編集するオプションは引き続きあります。
 
-**新しいメールデザイナーは、AMP 言語をサポートしていますか？**
+**Email DesignerはAMP言語をサポートしていますか？**
 
-現時点では、AMP をサポートしていません。
+現時点ではAMPをサポートしていません。
 
 **Marketo Engage サブスクリプションが IMS（Adobe Admin Console）に移行されたかどうかを確認するにはどうすればよいですか？**
 
 [Adobe Experience Cloud](https://experienceleague.adobe.com/ja){target="_blank"} 経由で Marketo Engage にログインすると、サブスクリプションは移行されています。
 
-**新しいメールデザイナーでは、どのブラウザーを使用できますか？**
+**電子メール Designerで使用できるブラウザーはどれですか？**
 
-現時点では、Google Chrome、Apple Safari、Microsoft Edge、Mozilla Firefox のいずれかを使用することをお勧めします。
+現時点では、Google Chrome、Apple Safari、Microsoft Edge、またはMozilla Firefoxを使用することをお勧めします。

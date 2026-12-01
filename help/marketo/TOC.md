@@ -4,7 +4,7 @@ user-guide-title: Marketo ガイド
 user-guide-description: Marketo 製品ドキュメント
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: a30f1b345b1f1df875e6bb1b9a4624de050747d8
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -499,7 +499,7 @@ ht-degree: 96%
       + [リードの調査](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [リードの読み込み](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [プログラムの検証](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + {hide-from-toc}[監視](product-docs/coworker-for-marketo/skills/observability.md)
+      + [監視](product-docs/coworker-for-marketo/skills/observability.md)
     + [MARKETO MCP](https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker パネル {#coworker-panel}
     + {hide-from-toc}[概要](product-docs/coworker-panel/overview.md)
