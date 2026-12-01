@@ -47,7 +47,7 @@ E メール Designerは、従来のE メールエディターに代わる最新�
 
 +++E メールデザイナーへのアクセス方法を確認します。
 
-Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） ](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート ](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
+Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
 
 ### ユーザの追加 {#add-users}
 
@@ -73,19 +73,19 @@ Email Designerにアクセスするには、Marketo Engage サブスクリプシ
 
 **その他の役立つ入門ガイド**
 
-* [電子メールテンプレートのオーサリング ](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：電子メールDesignerで電子メールテンプレートを作成、デザイン、アクセスする方法について説明します。
+* [電子メールテンプレートのオーサリング &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：電子メールDesignerで電子メールテンプレートを作成、デザイン、アクセスする方法について説明します。
 
 * [フラグメント](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}：メールおよびメールテンプレートの再利用可能なコンポーネントとしてビジュアルコンテンツフラグメントを作成および使用する方法について説明します。
 
 ### 最新機能 {#latest-features}
 
-* [ モジュール ](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: モジュールのライブラリにアクセスします。メールの組み立てを高速化し、コミュニケーション全体でデザインの一貫性を促進するように設計された、すぐに使用できる完全に構造化されたコンテンツブロックです。
+* [&#x200B; モジュール &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: モジュールのライブラリにアクセスします。メールの組み立てを高速化し、コミュニケーション全体でデザインの一貫性を促進するように設計された、すぐに使用できる完全に構造化されたコンテンツブロックです。
 
 * [画像からHTMLへのコンバーター](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：電子メールの準拠したPNG/JPEG画像ファイルをアップロードすると、電子メールのDesignerで使用するために自動的にHTMLに変換されます。
 
 * [ブランドテーマ](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}：Marketo Engage 内でブランドテーマを定義します。 ブランドの一貫性を確保するために、メールテンプレートやその他のメールアセットをまたいでスタイル設定を再利用および適用できます。
 
-* [ テンプレートインポーター](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：従来のメールエディターからメールテンプレートを読み込んで、Design StudioのEmail Designerと互換性のあるテンプレートを作成します。
+* [&#x200B; テンプレートインポーター](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：従来のメールエディターからメールテンプレートを読み込んで、Design StudioのEmail Designerと互換性のあるテンプレートを作成します。
 
 ## よくある質問 {#faq}
 
