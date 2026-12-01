@@ -4,14 +4,14 @@ title: 監視
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 1%
 ---
 # 監視 {#observability}
 
-Marketoインスタンスにおけるアクティビティを理解するために、平易な言葉で質問します。例えば、何がフィールドを変更したのか、なぜキャンペーンが実行されなかったのか、どのようにリストに参加したのか、メールが配信されたのか、何を実行する予定なのかなどを確認できます。
+例えば、フィールドが変更された理由、キャンペーンが機能しなかった理由、リストに参加した方法、メールが配信されたかどうか、実行スケジュールなど、Marketo Engage環境における行動を理解するために、平易な言葉で質問をすることができます。
 
 ## オブザーバビリティのスキルについて {#about-the-observability-skill}
 
