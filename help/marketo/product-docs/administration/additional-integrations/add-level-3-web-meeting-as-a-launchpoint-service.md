@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '101'
-ht-degree: 79%
+ht-degree: 72%
 ---
 # [!DNL Level 3 Web Meeting] を [!DNL LaunchPoint] サービスとして追加 {#add-level-three-web-meeting-as-a-launchpoint-service}
 
@@ -35,28 +35,24 @@ Marketo は、[!DNL Level 3 Web Meeting] の登録と出席を管理します。
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
-
 1. **[!UICONTROL LaunchPoint]**.をクリックします。
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
 
 1. 「**[!UICONTROL 新規]**」を選択し、次に「**[!UICONTROL 新規サービス]**」を選択します。
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
 
 1. **[!UICONTROL 表示名]**&#x200B;を入力します。 「**[!UICONTROL サービス]**」で、「**[!UICONTROL Level 3 Web Meeting]**」を選択します。
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
 
 1. 「**[!UICONTROL アクセス番号]**」、「**[!UICONTROL アクセスコード]**」、「**[!UICONTROL パスコード]**」を入力し、「**[!UICONTROL 作成]**」をクリックします。
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-5.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
 
-[!DNL Level 3 Web Meeting] アカウントが Marketo と同期されました。
-
-![](assets/add-level-three-web-meeting-as-a-launchpoint-service-6.png)
+お客様の[!DNL Level 3 Web Meeting] アカウントはMarketoと同期されました。
 
 >[!MORELIKETHIS]
 >
->[&#x200B; [!DNL Level 3 Web Meeting]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-level-3-web-meeting.md){target="_blank"} でイベントを作成する方法を参照してください。
+>[ [!DNL Level 3 Web Meeting]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-level-3-web-meeting.md){target="_blank"} でイベントを作成する方法を参照してください。
