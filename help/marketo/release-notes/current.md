@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # リリースノート：2026年11月 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
    <td> </td>
   </tr>
   <tr>
-   <td><strong>観察可能性スキル </strong>:Marketo Engage環境でのアクティビティを理解するために、平易な言葉で質問します（例：人物のフィールドが変更された理由、キャンペーンがアクションを実行した理由や実行しなかった理由）。</td>
+   <td><strong> インサイトのスキル </strong>: Marketo Engage データを理解するために、平易な言葉で質問します。 レポートと分析、アセットとキャンペーンの使用状況などの詳細を確認できます。</td>
    <td>リリース</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">監視</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">表面的なインサイト</a></td>
   </tr>
   <tr>
    <td> </td>
