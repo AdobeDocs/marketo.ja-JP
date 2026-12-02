@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '135'
-ht-degree: 85%
+source-wordcount: '127'
+ht-degree: 79%
 ---
 # [!DNL Zoom] を [!DNL LaunchPoint] サービスとして追加 {#add-zoom-as-a-launchpoint-service}
 
@@ -35,33 +35,29 @@ Marketo は、[!DNL Zoom] の登録と出席を管理します。
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-1.png)
-
 1. **[!UICONTROL LaunchPoint]**.をクリックします。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-2.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-1.png)
 
 1. 「**[!UICONTROL 新規]**」を選択し、次に「**[!UICONTROL 新規サービス]**」を選択します。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-3.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-2.png)
 
 1. **[!UICONTROL 表示名]**&#x200B;を入力します。 「**[!UICONTROL サービス]**」で、「**[!UICONTROL Zoom]**」を選択します。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-4.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-3.png)
 
 1. 「**[!UICONTROL Zoom にログイン]**」をクリックします。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-4.png)
 
 1. [!DNL Zoom] のログインウィンドウで、[!DNL Zoom] 資格情報を入力し、「**[!UICONTROL ログイン]**」をクリックします。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-6.png)
-
 1. ウィンドウが閉じたら、「**[!UICONTROL 作成]**」をクリックします。
 
-   ![](assets/add-zoom-as-a-launchpoint-service-7.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
 
-[!DNL Zoom] アカウントが Marketo と同期され、[!UICONTROL LaunchPoint] 領域に表示されます。
+お使いの[!DNL Zoom] アカウントはMarketoと同期されました。
 
 >[!CAUTION]
 >
@@ -69,4 +65,4 @@ Marketo は、[!DNL Zoom] の登録と出席を管理します。
 
 >[!MORELIKETHIS]
 >
->[&#x200B; [!DNL Zoom]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-zoom.md) でイベントを作成する方法を参照してください。
+>[ [!DNL Zoom]](/help/marketo/product-docs/demand-generation/events/create-an-event/create-an-event-with-zoom.md) でイベントを作成する方法を参照してください。
