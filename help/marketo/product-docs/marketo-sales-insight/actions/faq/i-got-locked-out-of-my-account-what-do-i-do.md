@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 67%
+source-wordcount: '64'
+ht-degree: 59%
 ---
 # 自分のアカウントから締め出されました。 どうすればいいですか？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-現時点で、アカウントのロックを解除する唯一の方法は、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support#)に問い合わせることです。
+現時点で、アカウントのロックを解除する唯一の方法は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/#)に問い合わせることです。

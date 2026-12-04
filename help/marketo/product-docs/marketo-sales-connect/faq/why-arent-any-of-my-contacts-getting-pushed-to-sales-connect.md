@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '91'
-ht-degree: 50%
+source-wordcount: '88'
+ht-degree: 44%
 ---
 # [!DNL Sales Connect] に取引先責任者がプッシュされない理由 {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-プッシュされた連絡先がない場合は、無効な[!DNL Salesforce]接続が存在している可能性があります。 [[!DNL Salesforce]  設定](https://toutapp.com/login)に移動し、接続を解除してから再接続します。 完全にリセットするまで、約 20 分待ちます。 その後もゼロの場合は、[&#x200B; ケース &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support#)をサポートに送信してください。
+プッシュされた連絡先がない場合は、無効な[!DNL Salesforce]接続が存在している可能性があります。 [[!DNL Salesforce]  設定](https://toutapp.com/login)に移動し、接続を解除してから再接続します。 完全にリセットするまで、約 20 分待ちます。 その後もゼロの場合は、[ ケース ](https://experienceleague.adobe.com/support/v2/#)をサポートに送信してください。

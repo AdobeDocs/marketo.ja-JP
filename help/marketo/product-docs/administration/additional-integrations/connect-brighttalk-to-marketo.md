@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '322'
-ht-degree: 63%
+source-wordcount: '290'
+ht-degree: 52%
 ---
 # [!DNL BrightTALK] の Marketo への接続 {#connect-brighttalk-to-marketo}
 
-[!DNL BrightTALK] チャネルを Marketo インスタンスに接続する方法を説明します。 これを行うには、BrightTALK と Marketo の両方で管理者である必要があります。
+[!DNL BrightTALK] チャネルを Marketo インスタンスに接続する方法を説明します。 これを行うには、BrightTALK と Marketo の両方で管理者である必要があります。&#x200B;
 
 >[!NOTE]
 >
@@ -49,46 +49,40 @@ ht-degree: 63%
 
 1. **[!UICONTROL 管理]**&#x200B;領域に戻ります。
 
-   ![](assets/connect-brighttalk-to-marketo-1.png)
-
 1. 「**[!UICONTROL 統合]**」で、「**[!UICONTROL LaunchPoint]**」をクリックします。
 
-   ![](assets/connect-brighttalk-to-marketo-2.png)
+   ![](assets/connect-brighttalk-to-marketo-1.png)
 
 1. **[!UICONTROL 新規]**&#x200B;ドロップダウンをクリックして、**[!UICONTROL 新規サービス]**&#x200B;を選択します。
 
+   ![](assets/connect-brighttalk-to-marketo-2.png)
+
+1. 任意の&#x200B;**[!UICONTROL 表示名]**&#x200B;を入力します。 「**[!UICONTROL サービス]**」ドロップダウンをクリックし、「**[!UICONTROL カスタム]**」を選択します。
+
    ![](assets/connect-brighttalk-to-marketo-3.png)
-
-1. 任意の&#x200B;**[!UICONTROL 表示名]**&#x200B;を入力します。 **[!UICONTROL サービス]**&#x200B;ドロップダウンをクリックし、**[!UICONTROL カスタム]**&#x200B;を選択します（[!DNL BrightTALK] は&#x200B;_選択しません_）。
-
-   ![](assets/connect-brighttalk-to-marketo-4.png)
-
-   >[!CAUTION]
-   >
-   >ドロップダウンの [!DNL BrightTALK] は選択しないでください。 このフィールドは削除中です。このフィールドを選択すると、[!DNL Marketo/BrightTALK]統合で重大な問題が発生する可能性があります。
 
 1. 任意の「[!UICONTROL 説明]」を入力します。 **[!UICONTROL API 専用ユーザー]**&#x200B;ドロップダウンをクリックし、手順 5 で作成した [!DNL BrightTALK API User] を選択します。 「**[!UICONTROL 作成]**」をクリックします。
 
-   ![](assets/connect-brighttalk-to-marketo-5.png)
+   ![](assets/connect-brighttalk-to-marketo-4.png)
 
 1. 先ほど作成したカスタムサービスの「**[!UICONTROL 詳細を表示]**」をクリックします。
 
+   ![](assets/connect-brighttalk-to-marketo-5.png)
+
+1. **[!UICONTROL クライアント ID]**&#x200B;と&#x200B;**[!UICONTROL クライアントシークレット]**&#x200B;をコピーして保存します。 「**[!UICONTROL 閉じる]**」をクリックします。
+
    ![](assets/connect-brighttalk-to-marketo-6.png)
-
-1. **[!UICONTROL クライアント ID]** および&#x200B;**[!UICONTROL クライアントシークレット]**&#x200B;をコピー（および保存）します。 「**[!UICONTROL 閉じる]**」をクリックします。
-
-   ![](assets/connect-brighttalk-to-marketo-7.png)
 
 1. 「**[!UICONTROL 統合]**」で、「**[!UICONTROL Web サービス]**」を選択します。
 
+   ![](assets/connect-brighttalk-to-marketo-7.png)
+
+1. **[!UICONTROL Rest API]**&#x200B;で、**[!UICONTROL エンドポイント]**&#x200B;と&#x200B;**[!UICONTROL ID]**&#x200B;をコピーして保存します。
+
    ![](assets/connect-brighttalk-to-marketo-8.png)
-
-1. **[!UICONTROL Rest API]** で、**[!UICONTROL エンドポイント]**&#x200B;および **[!UICONTROL ID]** をコピー（および保存）します。
-
-   ![](assets/connect-brighttalk-to-marketo-9.png)
 
 ## [!DNL BrightTALK] での追加手順 {#additional-steps-in-brighttalk}
 
-1. 手順 3 の [!DNL BrightTALK] コネクタの設定画面に戻り、手順 12 および 14 で保存した資格情報を入力します。
+1. 手順3から[!DNL BrightTALK] コネクタの設定画面に戻り、コピーして保存したすべての資格情報を入力します。
 
-資格情報が認証されると、[!DNL BrightTALK]がMarketoに正式に接続されました。 次の手順では、同期するデータフィールドを決定します。 それについてサポートが必要な場合は、[BrightTALK サポート &#x200B;](https://www.brighttalk.com/){target="_blank"}にお問い合わせください。
+資格情報が認証されると、[!DNL BrightTALK]がMarketoに正式に接続されました。 次の手順では、同期するデータフィールドを決定します。 それについてサポートが必要な場合は、[BrightTALK サポート ](https://www.brighttalk.com/){target="_blank"}にお問い合わせください。

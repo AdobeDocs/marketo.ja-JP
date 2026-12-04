@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 82%
+source-wordcount: '476'
+ht-degree: 81%
 ---
 # 手順 3／3：サーバー間接続を使用して Marketo ソリューションを接続 {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -34,7 +34,7 @@ ht-degree: 82%
 
 >[!IMPORTANT]
 >
->基本認証から [!DNL OAuth] にアップグレードする場合は、追加のパラメーターのアップデートについて [Marketo サポート](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。 この機能を有効にすると、新しい資格情報が入力されて同期が再度有効にされるまで、同期が一時的に停止されます。 この機能は、古い認証モードに戻る際には（2022年4月まで）無効にすることができます。
+>基本認証から [!DNL OAuth] にアップグレードする場合は、追加のパラメーターのアップデートについて [Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。 この機能を有効にすると、新しい資格情報が入力されて同期が再度有効にされるまで、同期が一時的に停止されます。 この機能は、古い認証モードに戻る際には（2022年4月まで）無効にすることができます。
 
 >[!NOTE]
 >

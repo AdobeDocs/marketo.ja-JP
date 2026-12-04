@@ -33,19 +33,19 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '573'
-ht-degree: 64%
+source-wordcount: '570'
+ht-degree: 63%
 ---
 # プログラムのインポート {#import-a-program}
 
-プログラムは、あるMarketo Engage サブスクリプションから別のサブスクリプションに読み込むことができます。 例えば、サンドボックスでプログラムを作成し、ライブサブスクリプションにインポートできます。 また、[Marketo プログラムライブラリ &#x200B;](/help/marketo/product-docs/core-marketo-concepts/programs/program-library/program-import-library-overview.md){target="_blank"}から事前定義済みのプログラムを読み込むこともできます。
+プログラムは、あるMarketo Engage サブスクリプションから別のサブスクリプションに読み込むことができます。 例えば、サンドボックスでプログラムを作成し、ライブサブスクリプションにインポートできます。 また、[Marketo プログラムライブラリ ](/help/marketo/product-docs/core-marketo-concepts/programs/program-library/program-import-library-overview.md){target="_blank"}から事前定義済みのプログラムを読み込むこともできます。
 
 >[!CAUTION]
 >
 >
->* プログラムを読み込むと、スニペットまたは[動的コンテンツ &#x200B;](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md){target="_blank"}を含むメール/ランディングページはスキップされます。
+>* プログラムを読み込むと、スニペットまたは[動的コンテンツ ](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md){target="_blank"}を含むメール/ランディングページはスキップされます。
 >
 >* 「カスタムオブジェクトが更新されました」トリガーを含むスマートリストを持つプログラムは、読み込みに失敗します。 以下の手順に従う前に、このトリガーをすべてのスマートリストから削除してください。
 
@@ -63,7 +63,7 @@ ht-degree: 64%
    >
    >* プログラムの読み込みは、「プログラムの読み込み」権限が有効になっているロールを持つユーザのみが使用できます。 詳しくは、[ユーザーのロールと権限の管理](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}を参照してください。
    >
-   >* サンドボックスアカウントをライブサブスクリプションに接続するには、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}にご連絡ください。
+   >* サンドボックスアカウントをライブサブスクリプションに接続するには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にご連絡ください。
 
 1. Marketo **[!UICONTROL サブスクリプション]**&#x200B;を選択してインポートするプログラムを選択します。 「**[!UICONTROL 次へ]**」をクリックします。
 

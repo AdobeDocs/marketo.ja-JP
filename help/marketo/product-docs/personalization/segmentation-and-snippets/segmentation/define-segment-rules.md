@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 403
-ht-degree: 93%
-
+source-wordcount: '400'
+ht-degree: 92%
 ---
-
 # セグメントルールの定義 {#define-segment-rules}
 
 セグメントルールを定義すると、顧客を異なる相互に排他的なグループに分類できます。
@@ -62,7 +60,7 @@ ht-degree: 93%
 
    >[!CAUTION]
    >
-   >アカウントフィールドのアクティビティログの動作は、選定に影響を与える可能性があります。 したがって、セグメントルールを定義する際には、アカウントフィールドを使用しないことをお勧めします。
+   >アカウントフィールドに対するアクティビティのログ記録の動作は、選定に影響を与える可能性があります。 したがって、セグメントルールを定義する際には、アカウントフィールドを使用しないことをお勧めします。
 
 1. 「**[!UICONTROL リード（ドラフト）]**」タブをクリックすると、このセグメントのメンバーになる資格のあるリードが表示されます。
 
@@ -74,9 +72,9 @@ ht-degree: 93%
 
    >[!CAUTION]
    >
-   >セグメント化で作成できるセグメントの合計数は、使用するフィルターの数と種類と、セグメントのロジックの複雑さによって異なります。 標準フィールドを使用して最大 100 個のセグメントを作成できますが、他のタイプのフィルターを使用すると複雑さが増し、セグメント化を承認できない場合があります。 例は、カスタムフィールド、リストのメンバー、リード所有者フィールド、収益ステージです。
+   >セグメントで作成できるセグメントの合計数は、使用するフィルターの数と種類と、セグメントのロジックの複雑さによって異なります。 標準フィールドを使用して最大 100 個のセグメントを作成できますが、他のタイプのフィルターを使用すると複雑さが増し、セグメント化を承認できない場合があります。 例は、カスタムフィールド、リストのメンバー、リード所有者フィールド、収益ステージです。
    >
-   >承認中にエラーメッセージが表示され、セグメント化の複雑さを軽減するためにサポートが必要な場合は、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)に問い合わせてください。
+   >承認中にエラーメッセージが表示され、セグメント化の複雑さを軽減するためにサポートが必要な場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)に問い合わせてください。
 
 1. ダッシュボードでは、円グラフでのセグメントおよび適用されたルールの概要をすばやく確認できます。
 
@@ -94,4 +92,4 @@ ht-degree: 93%
 
 >[!MORELIKETHIS]
 >
->[セグメンテーションの承認](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/approve-a-segmentation.md)
+>[セグメント化の承認](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/approve-a-segmentation.md)

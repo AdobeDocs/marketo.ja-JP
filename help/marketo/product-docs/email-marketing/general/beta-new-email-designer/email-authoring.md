@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1548'
-ht-degree: 9%
+source-wordcount: '1545'
+ht-degree: 8%
 ---
 # メールオーサリング {#email-authoring}
 
@@ -48,7 +48,7 @@ ht-degree: 9%
 
 >[!PREREQUISITES]
 >
->新しい電子メールデザイナーにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 まだ移行しておらず、迅速な対応をリクエストする場合は、アドビのアカウントチーム（担当のアカウントマネージャー）または [Marketo サポート](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
+>新しい電子メールデザイナーにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） ](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 まだ移行しておらず、迅速な対応をリクエストする場合は、アドビのアカウントチーム（担当のアカウントマネージャー）または [Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
 
 ## メールの作成 {#create-an-email}
 
@@ -80,11 +80,11 @@ ht-degree: 9%
 
 1. 「_メールを作成_」ページが読み込まれます。 いくつかのオプションから選択できます。
 
-* ビジュアルメールエディターを使用して[&#x200B; ゼロからデザイン &#x200B;](#design-from-scratch)
+* ビジュアルメールエディターを使用して[ ゼロからデザイン ](#design-from-scratch)
 
 * [HTMLまたはzip ファイルを使用して、独自のHTML](#import-html)を読み込む
 
-* [既存のテンプレートを選択](#choose-a-template) （サンプルのいずれか1つ、または既に保存されたもの）
+* [既存のテンプレートをSelect](#choose-a-template) （サンプルのいずれか1つ、または既に保存したもの）
 
 ### ゼロからデザイン {#design-from-scratch}
 
@@ -92,13 +92,13 @@ ht-degree: 9%
 
 1. _メールを作成_ ページで、**ゼロからデザイン**&#x200B;を選択します。
 
-1. メールに[構造とコンテンツ &#x200B;](#add-structure-and-content)を追加します。
+1. メールに[構造とコンテンツ ](#add-structure-and-content)を追加します。
 
 1. [画像](#add-assets)を追加します。
 
-1. コンテンツを[&#x200B; パーソナライズ &#x200B;](#personalize-content)します。
+1. コンテンツを[ パーソナライズ ](#personalize-content)します。
 
-1. リンクを確認し、[&#x200B; トラッキングを編集](#edit-url-tracking)します。
+1. リンクを確認し、[ トラッキングを編集](#edit-url-tracking)します。
 
 ### HTML の読み込み {#import-html}
 
@@ -122,7 +122,7 @@ ht-degree: 9%
 >
 >HTML コンテンツがアップロードされると、コンテンツは互換性モードになります。 このモードでは、テキストのパーソナライズ、リンクの追加、コンテンツへのアセットの追加のみを行うことができます。
 
-[&#x200B; ビジュアルメールエディターツール &#x200B;](#add-structure-and-content)を使用して、インポートしたコンテンツに必要な変更を加えることができます。
+[ ビジュアルメールエディターツール ](#add-structure-and-content)を使用して、インポートしたコンテンツに必要な変更を加えることができます。
 
 ### テンプレートの選択 {#choose-a-template}
 
@@ -140,7 +140,7 @@ ht-degree: 9%
 
 1. 「サンプルテンプレート」タブはデフォルトで開いています。
 
-1. 使用するテンプレートを選択します。
+1. 使用するテンプレートをSelectします。
 
    ![](assets/authoring-sample-templates-1.png)
 
@@ -170,7 +170,7 @@ ht-degree: 9%
 
    >[!TIP]
    >
-   >n:n列コンポーネントを選択して、選択した列数（3 ～ 10個）を定義します。 列の下にある矢印を移動して、各列の幅を定義することもできます。
+   >n:n列コンポーネントをSelectして、選択した列数（3 ～ 10個）を指定します。 列の下にある矢印を移動して、各列の幅を定義することもできます。
 
    ![](assets/authoring-add-structure-and-content-1.png)
 
@@ -186,7 +186,7 @@ ht-degree: 9%
 
 ### Assetsを追加 {#add-assets}
 
-Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marketo/product-docs/demand-generation/images-and-files/add-images-and-files-to-marketo.md){target="_blank"} セクションに保存されている画像を追加します。
+Marketo Engage インスタンスの[画像とファイル ](/help/marketo/product-docs/demand-generation/images-and-files/add-images-and-files-to-marketo.md){target="_blank"} セクションに保存されている画像を追加します。
 
 >[!NOTE]
 >
@@ -202,7 +202,7 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
    >[!NOTE]
    >
-   >既存の画像を置き換えるには、画像を選択し、右側の「設定」タブで「**アセットを選択**」をクリックします。
+   >既存の画像を置き換えるには、画像を選択し、右側の「設定」タブで「**アセットをSelect**」をクリックします。
 
 ### レイヤー、設定、スタイル {#layers-settings-styles}
 
@@ -212,9 +212,9 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
 次の例では、列で構成される構造コンポーネント内のパディングと垂直方向の整列を調整する手順の概要を示します。
 
-1. 構造コンポーネントの列をキャンバスで直接選択するか、左側に表示されている&#x200B;_ナビゲーションツリー_&#x200B;を使用して選択します。
+1. 構造コンポーネントの列をカンバスに直接Selectするか、左側に表示されている&#x200B;_ナビゲーションツリー_&#x200B;を使用します。
 
-1. 列ツールバーで、_[!UICONTROL 列を選択]_ ツールをクリックし、編集するツールを選択します。
+1. 列ツールバーで、_[!UICONTROL 列をSelect]_ ツールをクリックし、編集するツールを選択します。
 
    構造ツリーから選択することもできます。 その列の編集可能なパラメーターは、右側の&#x200B;_[!UICONTROL 設定]_ タブと&#x200B;_[!UICONTROL スタイル]_ タブに表示されます。
 
@@ -229,7 +229,7 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
    * **[!UICONTROL 線形]**&#x200B;の場合、_上位_、_中央_、または&#x200B;_下位_ アイコンを選択します。
    * **[!UICONTROL パディング]**&#x200B;の場合、すべての側面のパディングを定義します。
 
-     パディングを調整する場合は、**[!UICONTROL 各辺の異なるパディング]**&#x200B;を選択します。 同期を解除するには、_ロック_ アイコンをクリックします。
+     Select **[!UICONTROL パディングを調整する場合は、各辺]**&#x200B;ごとに異なるパディングを指定します。 同期を解除するには、_ロック_ アイコンをクリックします。
 
    * **[!UICONTROL 詳細]** セクションを展開して、列のインラインスタイルを定義します。
 
@@ -243,11 +243,11 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
 トークンは、新しいエディターでは従来と同じように機能しますが、アイコンは異なります。 次の例では、フォールバックテキストを含む名トークンの追加の概要を示しています。
 
-1. テキストコンポーネントを選択します。 トークンを表示する場所にカーソルを置き、**パーソナライゼーションを追加** アイコンをクリックします。
+1. テキストコンポーネントをSelectします。 トークンを表示する場所にカーソルを置き、**パーソナライゼーションを追加** アイコンをクリックします。
 
    ![](assets/authoring-personalize-content-1.png)
 
-1. 目的の[&#x200B; トークンタイプ &#x200B;](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}をクリックします。
+1. 目的の[ トークンタイプ ](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}をクリックします。
 
    ![](assets/authoring-personalize-content-2.png)
 
@@ -313,7 +313,7 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
 >[!NOTE]
 >
->[業務用メール &#x200B;](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md) （マーケティング以外）に購読解除オプションを追加する必要はありません。
+>[業務用メール ](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md) （マーケティング以外）に購読解除オプションを追加する必要はありません。
 
 * **HTMLのテキストバージョンが空です**: HTML コンテンツを表示できない場合は、メール本文のテキストバージョンを定義する必要があります。
 
@@ -341,9 +341,9 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
 新しいエディターでメールを作成した後、他のメールと同様に、スマートキャンペーンやスマートリストでメールを参照できます。
 
-* 通常の手順[&#128279;](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md)に従って スマートリストで参照します。
+* 通常の手順](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md)に従って[ スマートリストで参照します。
 
-* 通常の手順[&#128279;](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md)に従って スマートキャンペーンで参照します。
+* 通常の手順](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md)に従って[ スマートキャンペーンで参照します。
 
 >[!NOTE]
 >
@@ -351,4 +351,4 @@ Marketo Engage インスタンスの[画像とファイル &#x200B;](/help/marke
 
 >[!MORELIKETHIS]
 >
->[電子メールテンプレート &#x200B;](/help/marketo/product-docs/email-marketing/general/beta-new-email-designer/email-templates.md){target="_blank"}：新しいデザイナーで電子メールテンプレートを作成、デザイン、アクセスする方法について説明します。
+>[電子メールテンプレート ](/help/marketo/product-docs/email-marketing/general/beta-new-email-designer/email-templates.md){target="_blank"}：新しいデザイナーで電子メールテンプレートを作成、デザイン、アクセスする方法について説明します。

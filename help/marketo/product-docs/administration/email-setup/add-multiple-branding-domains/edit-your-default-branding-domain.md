@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '139'
-ht-degree: 53%
+source-wordcount: '136'
+ht-degree: 49%
 ---
 # デフォルトのブランディングドメインの編集 {#edit-your-default-branding-domain}
 
@@ -40,7 +40,7 @@ ht-degree: 53%
 
    ![](assets/edit-your-default-branding-domain-2.png)
 
-1. [!UICONTROL &#x200B; ブランディングドメイン &#x200B;] テーブルで、汎用ドメインを選択し、**[!UICONTROL 編集]**&#x200B;をクリックして、会社のブランドドメインに変更します。
+1. [!UICONTROL  ブランディングドメイン ] テーブルで、汎用ドメインを選択し、**[!UICONTROL 編集]**&#x200B;をクリックして、会社のブランドドメインに変更します。
 
    ![](assets/edit-your-default-branding-domain-3.png)
 
@@ -56,4 +56,4 @@ ht-degree: 53%
 
 >[!NOTE]
 >
->既存のSSLを更新または削除する必要がある場合は、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}にお問い合わせください。
+>既存のSSLを更新または削除する必要がある場合は、[Marketo サポート ](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください。

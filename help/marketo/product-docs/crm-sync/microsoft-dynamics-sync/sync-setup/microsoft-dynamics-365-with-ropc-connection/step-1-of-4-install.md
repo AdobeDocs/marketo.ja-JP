@@ -13,10 +13,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '311'
-ht-degree: 76%
+source-wordcount: '308'
+ht-degree: 74%
 ---
 # 手順 1／4：リソース所有者のパスワード制御接続を使用した Marketo ソリューションのインストール {#step-1-of-4-install-the-marketo-solution-ropc}
 
@@ -25,7 +25,7 @@ ht-degree: 76%
 >[!CAUTION]
 >
 >* 初期同期が完了する前にカスタムエンティティの同期を有効にしないでください。 初回同期が完了すると、メールで通知されます。
->* [!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+>* [!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート ](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
 
 >[!NOTE]
 >

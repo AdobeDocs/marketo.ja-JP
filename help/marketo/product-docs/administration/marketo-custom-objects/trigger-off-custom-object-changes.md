@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 81%
+source-wordcount: '200'
+ht-degree: 79%
 ---
 # カスタムオブジェクトの変更のトリガー {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 81%
 >
 >* フィルターとしてではなくトリガーとして使用
 >
->カスタムオブジェクト変更トリガーを有効にするには、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+>カスタムオブジェクト変更トリガーを有効にするには、[Marketo サポート ](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
 
 スマートキャンペーンのスマートリストでは、カスタムオブジェクトが個人または会社に追加されたときのフローアクションをトリガーできます。 また、カスタムオブジェクトの&#x200B;_変更_&#x200B;をトリガーとして使用するスマートリストを作成することもできます。 例えば、コース名が更新されたときにメールを送信する場合に使用します。
 

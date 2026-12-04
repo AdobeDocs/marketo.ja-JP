@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 78%
+source-wordcount: '449'
+ht-degree: 77%
 ---
 # 専用 IP アドレスを使用したメール送信 {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -32,7 +32,7 @@ ht-degree: 78%
 >
 >専用 IP はアドオン製品です。 すべてのユーザーが専用 IP をプログラムに追加する資格を持つわけではありません。 専用 IP を維持するには、月に 100,000 件を超えるメールを送信し、キャンペーンの安定したケイデンスを維持する必要があります。 専用 IP を Marketo プログラムに追加する方法の詳細については、アカウントチームにお問い合わせください。
 >
->月に送信するメールが 100,000 件未満で、キャンペーンの量が変化する場合、または季節に応じてメールを送信する場合は、専用 IP を維持できません。 Marketo は、厳格なベストプラクティスに従う顧客向けに、個別の信頼できる IP 共有プールを維持しています。 Marketoの信頼済みIP プログラムに申し込むには、[このアンケート &#x200B;](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html)に入力してください。
+>月に送信するメールが 100,000 件未満で、キャンペーンの量が変化する場合、または季節に応じてメールを送信する場合は、専用 IP を維持できません。 Marketo は、厳格なベストプラクティスに従う顧客向けに、個別の信頼できる IP 共有プールを維持しています。 Marketoの信頼済みIP プログラムに申し込むには、[このアンケート ](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html)に入力してください。
 
 すべての Marketo アカウントは共有 IP から使用開始し、すぐにメールを送信できます。 専用IPを追加する場合は、配信品質コンサルタントと協力してIPのプロビジョニングをスケジュールします。
 
@@ -55,4 +55,4 @@ ht-degree: 78%
 
 >[!CAUTION]
 >
->バウンス件数が多い場合や、その他の問題がある場合は、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。 クリーンなデータベースの管理と、プログラムへのエンゲージメントの向上に関する詳細なサポートについては、Marketoのメール配信品質コンサルタントがカスタムサービスパッケージを利用できます。
+>バウンス件数が多い場合や、その他の問題がある場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。 クリーンなデータベースの管理と、プログラムへのエンゲージメントの向上に関する詳細なサポートについては、Marketoのメール配信品質コンサルタントがカスタムサービスパッケージを利用できます。

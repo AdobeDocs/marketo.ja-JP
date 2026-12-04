@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 77%
+source-wordcount: '589'
+ht-degree: 76%
 ---
 # スマートリストのベストプラクティス {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ ht-degree: 77%
 >
 >**Marketo Engage ユーザーはそれぞれ異なります。** データベースが大きくなればなるほど、より多くの処理が行われます。 保存したアクティビティが多いほど、アクティビティの検索にかかる時間が長くなります。
 >
->動作が遅いと感じる場合は、以下のヒントを試してください。 問題が解決しない場合は、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}にお問い合わせ下さい。
+>動作が遅いと感じる場合は、以下のヒントを試してください。 問題が解決しない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせ下さい。
 
 1. **履歴を制限する** - 履歴フィルター（アクティビティフィルター）は、リソースを最も多く消費し、時間のかかる操作の 1 つです。 使用する必要がある場合は、検索対象となるデータセットを減らせるよう、日付範囲をできるだけ短くするようにしてください。 また、日付範囲は保持期間に優先しません。 例：クエリ中のアクティビティに90日間の保持期間があり、「過去100日間」を選択した場合、過去90日間の結果のみが返されます。 アクティビティの保持期間[は、ここ](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}で確認できます。
 1. **ネストされたスマートリストを制限する** - 新しいスマートリストを作成する場合は、使用する「スマートリストのメンバー」フィルターの量を制限します。 これはスマートリストのネストと呼ばれ、参照される各スマートリストによって処理時間が長くなります。 代わりに、静的リストを参照するか、[セグメント化](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}を活用します。
@@ -51,7 +51,7 @@ ht-degree: 77%
 1. **複数値の貼り付けを倹約する** - 複数選択は、数十個または数百個の値を貼り付けるように設計されています。 ただし、多数貼り付けると、非常に低速になります。
 1. **制約の追加を倹約する** - これらは、ルールと関連する値の小さな詳細です。 制約を追加するほど、処理時間が長くなります。
 1. **キャンペーンの簡素化 –** 100以上の独立したルールは、処理に時間がかかります。 シンプルに保つと、速度が向上します。さらに、理解しやすくなります。
-1. **メールアドレスフィルターを使用する際は、ドメイン名の前に@記号を含める**&#x200B;**&#x200B;** - これにより、クエリがより高速になります。 例：_email contains &#39;somedomain.com&#39;_&#x200B;を使用する代わりに、_email contains &#39;@somedomain.com_&#39;を使用します。 「contains」を含む複数のメールアドレスを使用している場合は、すべて「@」で始める必要があります。
+1. **メールアドレスフィルターを使用する際は、ドメイン名の前に@記号を含める****** - これにより、クエリがより高速になります。 例：_email contains &#39;somedomain.com&#39;_&#x200B;を使用する代わりに、_email contains &#39;@somedomain.com_&#39;を使用します。 「contains」を含む複数のメールアドレスを使用している場合は、すべて「@」で始める必要があります。
 
 >[!TIP]
 >

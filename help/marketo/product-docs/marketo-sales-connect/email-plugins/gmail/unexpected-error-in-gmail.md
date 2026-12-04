@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 82%
+source-wordcount: '104'
+ht-degree: 77%
 ---
 # Gmail での予期しないエラー {#unexpected-error-in-gmail}
 
@@ -26,4 +26,4 @@ ht-degree: 82%
 
 1. 切断後、「**[!UICONTROL Google に接続]**」をクリックします。
 
-   再接続したら、Gmail に戻ってページを更新し、メールの送信を再試行してください。 それでも問題が解決しない場合は、サポートチームに[チケットを送信](https://nation.marketo.com/t5/Support/ct-p/Support)してください。
+   再接続したら、Gmail に戻ってページを更新し、メールの送信を再試行してください。 それでも問題が解決しない場合は、サポートチームに[チケットを送信](https://experienceleague.adobe.com/support/v2/)してください。
