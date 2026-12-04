@@ -17,16 +17,16 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '267'
-ht-degree: 77%
+source-wordcount: '264'
+ht-degree: 75%
 ---
 # [!DNL Microsoft Dynamics] 同期の検証 {#validate-microsoft-dynamics-sync}
 
 >[!CAUTION]
 >
->[!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+>[!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 ## Marketo で同期検証を実行する {#run-validate-sync-in-marketo}
 

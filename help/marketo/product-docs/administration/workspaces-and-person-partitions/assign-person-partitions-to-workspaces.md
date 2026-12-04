@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 57%
+source-wordcount: '140'
+ht-degree: 53%
 ---
 # 顧客パーティションのワークスペースへの割り当て {#assign-person-partitions-to-workspaces}
 
@@ -35,7 +35,7 @@ ht-degree: 57%
 
 >[!CAUTION]
 >
->ワークスペースと顧客パーティションは複雑になる場合があります。 設定のヘルプについては、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}にお問い合わせください。
+>ワークスペースと顧客パーティションは複雑になる場合があります。 設定のヘルプについては、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 

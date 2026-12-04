@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '680'
-ht-degree: 36%
+source-wordcount: '677'
+ht-degree: 35%
 ---
 # メールデザイナー - 概要 {#overview}
 
@@ -47,7 +47,7 @@ E メール Designerは、従来のE メールエディターに代わる最新�
 
 +++E メールデザイナーへのアクセス方法を確認します。
 
-Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
+Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 ### ユーザの追加 {#add-users}
 

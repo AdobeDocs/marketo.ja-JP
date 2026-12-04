@@ -13,16 +13,14 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 89%
-
+source-wordcount: '218'
+ht-degree: 87%
 ---
-
 # Demandbase {#demandbase}
 
-Demandbase ユーザは、Dynamic Chat でのダイアログターゲティング、条件付きブランディング、カスタムルーティングに Demandbase のユーザ属性を使用できます。
+Demandbase ユーザは、Dynamic Chat でのダイアログターゲティング、条件付きブランディング、およびカスタムルーティングに Demandbase の人物属性を使用できます。
 
 ## Dynamic Chat の API キーへのアクセス {#access-the-api-key-for-dynamic-chat}
 
@@ -44,7 +42,7 @@ Demandbase ユーザは、Dynamic Chat でのダイアログターゲティン�
 
 1. 「_コピー_」アイコンを使用して、ページ下部の API トークン文字列をコピーします。
 
-1. [Marketo サポート](https://nation.marketo.com/t5/support/ct-p/Support)にチケットを送信し、API トークン文字列を指定して、Demandbase 統合を有効にします。
+1. [Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にチケットを送信し、API トークン文字列を指定して、Demandbase 統合を有効にします。
 
 >[!NOTE]
 >
@@ -52,7 +50,7 @@ Demandbase ユーザは、Dynamic Chat でのダイアログターゲティン�
 
 ## 統合機能 {#integration-features}
 
-ダイアログや対話型フローを作成しながら、ネイティブ属性とカスタム属性に加えて、Demandbase 属性に基づいてオーディエンスのターゲットを設定します。
+ダイアログや対話型フローを作成しながら、ネイティブ属性とカスタム属性に加えて、Demandbase 属性に基づいてオーディエンスをターゲティングします。
 
 ![](assets/demandbase-2.png)
 

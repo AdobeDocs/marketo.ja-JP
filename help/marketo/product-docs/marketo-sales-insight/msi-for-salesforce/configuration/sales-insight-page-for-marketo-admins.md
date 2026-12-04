@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '416'
-ht-degree: 96%
+source-wordcount: '413'
+ht-degree: 95%
 ---
 # Marketo 管理者向け [!DNL Sales Insight] ページ {#sales-insight-page-for-marketo-admins}
 
@@ -101,7 +101,7 @@ Marketo 管理者には、[!DNL Sales Insight] に関する特定の権限があ
 
 **トークンの有効期限：**
 
-トークンの有効期限は、機能マネージャーで制御します。 有効／無効を切り替えるには、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。 有効にすると、すべての Marketo トークンは 10 分以内に期限切れになります。 無効にすると、Marketo トークンは期限切れになりません。
+トークンの有効期限は、機能マネージャーで制御します。 有効／無効を切り替えるには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。 有効にすると、すべての Marketo トークンは 10 分以内に期限切れになります。 無効にすると、Marketo トークンは期限切れになりません。
 
 トークンの有効期限機能を有効にする前に生成されたトークンには、有効期限が設定されていないため、この機能が現在有効であっても期限切れになりません。
 

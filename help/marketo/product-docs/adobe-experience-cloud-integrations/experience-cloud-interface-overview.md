@@ -1,5 +1,5 @@
 ---
-description: 1つのインスタンスでMarketo Engageを提供するAdobe Experience Cloud インターフェイスと統合シェルについて説明します。 このツールを使用すると、ログインしたり、Adobe製品を切り替えたり、ヘルプや通知にアクセスしたりできます。
+description: Marketo Engageを1つのインスタンスで提供するAdobe Experience Cloud インターフェイスと統合シェルについて説明します。 このツールを使用すると、ログインしたり、Adobe製品を切り替えたり、ヘルプや通知にアクセスしたりできます。
 title: Adobe Experience Cloud インターフェイスの概要
 exl-id: 7aaf6926-c921-4182-a8ef-d594643a5c1c
 feature: Integrations
@@ -17,20 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
-# Adobe Experience Cloud インターフェイスの概要 {#adobe-experience-cloud-interface-overview}
+# Adobe Experience Cloud インターフェイスの概要&#x200B; {#adobe-experience-cloud-interface-overview}
 
 Adobe Experience Cloud インターフェイスは、Adobe Experience Cloud アプリケーションおよびサービスの「シェル」のルックアンドフィールを揃えます。 しかし、それは新しいデザイン以上のものです。 シングルページアプリケーションであり、シングルインスタンスでユーザーエクスペリエンスを提供します。
 
 ## ユーザーフロー {#user-flow}
 
-まだAdobe Experience Cloud製品にログインしていない場合は、次の[!DNL Marketo Engage]に直接ログインします：[https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage)。
+Adobe Experience Cloud製品にまだログインしていない場合は、次の[!DNL Marketo Engage]に直接ログインします：[https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage)。
 
 _さんがすでに_&#x200B;様がAdobe Experience Cloud製品にログインしている場合は、メニューアイコンをクリックし、**[!DNL Marketo Engage]**&#x200B;を選択します。
 
@@ -38,7 +36,7 @@ _さんがすでに_&#x200B;様がAdobe Experience Cloud製品にログインし
 
 >[!NOTE]
 >
->サブスクリプションを購入しているAdobe Experience Cloud製品によって、ドロップダウンメニューが異なる場合があります。
+>ドロップダウンメニューは、購読しているAdobe Experience Cloud製品によって異なる場合があります。
 
 ## 新機能 {#new-features}
 
@@ -52,7 +50,7 @@ _さんがすでに_&#x200B;様がAdobe Experience Cloud製品にログインし
 
 **アプリケーションの切り替え**
 
-複数のアドビ製品にアクセスできるユーザーは、簡単に切り替えることができます。
+複数のアドビ製品にアクセスできるユーザは、切替スイッチを使って簡単に切り替えることができます。
 
 ![](assets/unified-shell-overview-3.png)
 
@@ -72,7 +70,7 @@ _さんがすでに_&#x200B;様がAdobe Experience Cloud製品にログインし
 
 **Experience Cloud インターフェイスを使用して[!DNL Marketo Engage]にログインできません。 何が問題なのでしょうか？**
 
-Adobe Experience Cloud にログインできるが、「ページの読み込みに失敗しました」というエラーが表示される場合は、[!DNL Marketo Engage] 側の問題が考えられます。 サポートについては、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support)にお問い合わせください。
+Adobe Experience Cloud にログインできるが、「ページの読み込みに失敗しました」というエラーが表示される場合は、[!DNL Marketo Engage] 側の問題が考えられます。 サポートについては、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 **ユーザー履歴、グローバル検索、Marketo 通知およびタスクトレイはどこに移動しましたか？**
 

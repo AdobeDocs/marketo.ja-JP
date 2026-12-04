@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 94%
+source-wordcount: '509'
+ht-degree: 93%
 ---
 # リードと顧客の照合 {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Marketo のリードとアカウントの照合は Marketo [!UICONTROL ターゲ
 
 >[!NOTE]
 >
->Salesforce で LeanData を使用してリードとアカウントの照合を行う場合、Marketo にはそれらの照合結果を Marketo インスタンスと同期するための統合機能があります。 この機能を有効にするには、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)に問い合わせてください。以下で LeanData の設定方法を説明します。
+>Salesforce で LeanData を使用してリードとアカウントの照合を行う場合、Marketo にはそれらの照合結果を Marketo インスタンスと同期するための統合機能があります。 この機能を有効にするには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)に問い合わせてください。以下で LeanData の設定方法を説明します。
 
 ## リードとアカウントの照合における LeanData の使用 {#using-leandata-for-lead-to-account-matching}
 
-[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)がお使いのアカウントで LeanData を有効にした後、以下の手順に従って設定します。
+[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)がお使いのアカウントで LeanData を有効にした後、以下の手順に従って設定します。
 
 1. Salesforce の左側のナビゲーションで、**[!UICONTROL セットアップホーム]**&#x200B;をクリックします。
 

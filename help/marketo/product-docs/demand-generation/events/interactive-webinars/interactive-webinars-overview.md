@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # インタラクティブウェビナーの概要 {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ ht-degree: 87%
 
 >[!IMPORTANT]
 >
->Adobe Connect によるインタラクティブウェビナーは、Adobe Connect へのビルトイン統合を備えた機能です。 インタラクティブウェビナーの使用には、追加の利用条件が適用されます。 契約を確認するか、[Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}に連絡して、その他の利用条件についてお問い合わせください。
+>Adobe Connect によるインタラクティブウェビナーは、Adobe Connect へのビルトイン統合を備えた機能です。 インタラクティブウェビナーの使用には、追加の利用条件が適用されます。 契約を確認するか、[Adobe](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}に連絡して、その他の利用条件についてお問い合わせください。
 
 ## インタラクティブウェビナーとは？ {#what-is-interactive-webinars}
 

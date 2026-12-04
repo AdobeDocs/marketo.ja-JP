@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1410'
+source-wordcount: '1407'
 ht-degree: 38%
 ---
 # [!DNL Salesforce] 診断 {#salesforce-diagnostics}
@@ -70,7 +70,7 @@ ht-degree: 38%
 **カテゴリー：**&#x200B;その他
 **メッセージ：**&#x200B;は変換済みリードを参照できません
 **何が起こっているのか：**&#x200B;連絡先とリードの最新のアクティビティのログ中に、コンバージョン済みリードにログを記録しようとしています。 また、いくつかのトークも見ました。
-**トラブルシューティング手順：**&#x200B;インスタンスがある場合、アドビの[サポートチーム](https://nation.marketo.com/t5/Support/ct-p/Support)に報告してください。
+**トラブルシューティング手順：**&#x200B;インスタンスがある場合、アドビの[サポートチーム](https://experienceleague.adobe.com/support/v2/?lang=ja)に報告してください。
 
 **エラー：** ENTITY_IS_LOCKED
 **カテゴリー：** アクセス/検証
@@ -158,7 +158,7 @@ ht-degree: 38%
 
 **エラー：**&#x200B;無効なタイプ
 **カテゴリー：** アクセス/検証
-**Message:** CreatedDate, （タスクからIDを選択） FROM リード WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject` type &#39;Lead&#39;はサポートされていません。 カスタムオブジェクトを使用する場合は、必ずエンティティ名の後に「__c」を付けてください。 適切な名前を指定するには、WSDLまたはdescribe呼び出しを参照してください
+**Message:** CreatedDate, （SELECT Id FROM Tasks） FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject` type &#39;Lead&#39;はサポートされていません。 カスタムオブジェクトを使用する場合は、必ずエンティティ名の後に「__c」を付けてください。 適切な名前を指定するには、WSDLまたはdescribe呼び出しを参照してください
 **何が起こっているのか：** ユーザーがアクセス権を持たないオブジェクトの種類をSalesforceからクエリしようとしています。 これは、ユーザーがリードオブジェクトに適切なアクセス権を持っていないことが原因である可能性が高いです。
 **トラブルシューティング手順：** Salesforce のリードオブジェクトに対して読み取りおよび更新アクセス権を付与するか、リードレコードへのメールログと最新のアクティビティのログをオフにします。
 

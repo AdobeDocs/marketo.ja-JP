@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '77'
-ht-degree: 71%
+source-wordcount: '74'
+ht-degree: 64%
 ---
 # 自分のアカウントから締め出されました。 どうすればいいですか？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-ログインの試行回数を超えると、アカウントがロックされます。 ロックを解除する方法については、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support#)にお問い合わせください。
+ログインの試行回数を超えると、アカウントがロックされます。 ロックを解除する方法については、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja#)にお問い合わせください。

@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1391'
-ht-degree: 95%
+source-wordcount: '1388'
+ht-degree: 94%
 ---
 # [!UICONTROL パフォーマンスインサイト]に関する FAQ {#performance-insights-faq}
 
@@ -99,7 +99,7 @@ MPI は、すべての商談が分析に含まれているかどうかを計算�
 
 ## 売上高レポートに、標準の「Salesforce 商談額」フィールドではなく、カスタムの「Salesforce 商談」フィールドを使用したいのですが、MPI でそのようにできますか？ MPI でそのようにできますか？ {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-はい。 [Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)は、フィールドタイプが通貨である限り、Marketo の「商談額」フィールドをカスタムの「Salesforce 商談」フィールドに再マッピングできます。 MPI は「Marketo 商談額」フィールドを参照するので、MPI は再マッピングされたカスタム Salesforce フィールドのデータを使用できます。
+はい。 [Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)は、フィールドタイプが通貨である限り、Marketo の「商談額」フィールドをカスタムの「Salesforce 商談」フィールドに再マッピングできます。 MPI は「Marketo 商談額」フィールドを参照するので、MPI は再マッピングされたカスタム Salesforce フィールドのデータを使用できます。
 
 >[!NOTE]
 >

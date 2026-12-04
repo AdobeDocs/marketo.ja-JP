@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 62%
+source-wordcount: '201'
+ht-degree: 60%
 ---
 # Marketo でのカスタムフィールドの作成 {#create-a-custom-field-in-marketo}
 
@@ -52,7 +52,7 @@ Marketo Engageでカスタムフィールドを作成して、データを保存
 
    >[!NOTE]
    >
-   >_会社_&#x200B;オブジェクトは自分で選択できませんが、[Marketo サポート](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}に連絡してリクエストできます。
+   >_会社_&#x200B;オブジェクトは自分で選択できませんが、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}に連絡してリクエストできます。
 
 1. 「_[!UICONTROL タイプ]_」フィールドを選択します。 これにより、Marketoのスマートリストおよびフォームでのレンダリング方法が変更されます。
 

@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '234'
-ht-degree: 41%
+source-wordcount: '231'
+ht-degree: 38%
 ---
 # モデルとインサイト {#models-and-insights}
 
@@ -34,7 +34,7 @@ Marketo Engageの&#x200B;**[!UICONTROL 管理者]** エリアの&#x200B;**[!UICO
 
 ![画像 1](assets/models-and-insights-1.png)
 
-* **トレーニングステータス**：モデルが積極的にトレーニング（予測の改善）を実施しているかどうかを示します。 トレーニングは2週間ごとに自動的に行われます。 _処理中_&#x200B;のモデルは、完了までに最大24時間かかる場合があります。 _失敗_&#x200B;したモデルについては、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}にお問い合わせください。
+* **トレーニングステータス**：モデルが積極的にトレーニング（予測の改善）を実施しているかどうかを示します。 トレーニングは2週間ごとに自動的に行われます。 _処理中_&#x200B;のモデルは、完了までに最大24時間かかる場合があります。 _失敗_&#x200B;したモデルについては、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。
 * **スコアリングステータス**：モデルがプログラムメンバーの予測（可能性の割合）を積極的に計算しているかどうかを示します。
 * **パフォーマンス**: データの完全性とデータ品質に基づくモデルの正常性の分類（以下を参照）。
 * **データの完全性**：存在／完了しているデータ属性の割合。

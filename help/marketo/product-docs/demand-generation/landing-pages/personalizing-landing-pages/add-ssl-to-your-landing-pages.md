@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 67%
+source-wordcount: '863'
+ht-degree: 65%
 ---
 # ランディングページへの SSL の追加 {#add-ssl-to-your-landing-pages}
 
@@ -79,7 +79,7 @@ Marketo Engage では、デフォルトで、セキュリティで保護され�
 
 1. ページで、上部の「**[!UICONTROL ルール]**」タブを選択します。
 
-1. 編集するドメイン エイリアスの行を選択し、上部の&#x200B;**[!UICONTROL Add SSL]**&#x200B;をクリックします。
+1. 編集するドメインエイリアス行をSelectし、上部の&#x200B;**[!UICONTROL Add SSL]**&#x200B;をクリックします。
 
    ![管理領域 – 統合/ ランディングページ – ルール タブ – ドメインエイリアスを選択](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,7 +123,7 @@ Marketo Engage では、デフォルトで、セキュリティで保護され�
   </tr>
   <tr>
     <td><i>ドメインの作成中に予期しないエラーが発生しました。 サポートにお問い合わせください。</i></td>
-    <td>予期しないエラーが発生しました。 ログとエラーの詳細を収集し、問題を<a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo サポート</a>にエスカレートしてください。</td>
+    <td>予期しないエラーが発生しました。 ログとエラーの詳細を収集し、問題を<a href="https://experienceleague.adobe.com/support/v2/?lang=ja" target="_blank">Marketo サポート</a>にエスカレートしてください。</td>
   </tr>
 </tbody></table>
 
@@ -131,8 +131,8 @@ Marketo Engage では、デフォルトで、セキュリティで保護され�
 
 * **Marketo EngageへのドメインのDNS マッピング**: UIにドメインを追加する前に、CNAMEを[Marketoが提供するドメインにマッピングする必要があります](https://experienceleague.adobe.com/ja/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **カスタム SSL**：カスタム SSL が必要な場合は、[サポートチケット](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}を送信してください。 SSL 作成にセルフサービスチェックボックスを使用しないでください。
+* **カスタム SSL**：カスタム SSL が必要な場合は、[サポートチケット](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}を送信してください。 SSL 作成にセルフサービスチェックボックスを使用しないでください。
 
-* **既存の SSL**：ドメインの追加中に、事前に手動で作成した可能性のある既存の SSL がシステムによってチェックされます。 この検証が発生した場合は、SSL 作成を選択せずにドメインを作成すると、SSL が接続されます。 詳細またはオプションについては、[&#x200B; サポート &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}にお問い合わせください。
+* **既存の SSL**：ドメインの追加中に、事前に手動で作成した可能性のある既存の SSL がシステムによってチェックされます。 この検証が発生した場合は、SSL 作成を選択せずにドメインを作成すると、SSL が接続されます。 詳細またはオプションについては、[&#x200B; サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。
 
-* **ドメインの削除**: ドメイン **を自動的に削除しても、SSL証明書は削除されません**。 このガードレールは、web サイトに SSL 証明書がない結果となるユーザーエラーを防ぎます。 SSL証明書を削除する場合は、[&#x200B; サポートにお問い合わせください](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+* **ドメインの削除**: ドメイン **を自動的に削除しても、SSL証明書は削除されません**。 このガードレールは、web サイトに SSL 証明書がない結果となるユーザーエラーを防ぎます。 SSL証明書を削除する場合は、[&#x200B; サポートにお問い合わせください](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}。

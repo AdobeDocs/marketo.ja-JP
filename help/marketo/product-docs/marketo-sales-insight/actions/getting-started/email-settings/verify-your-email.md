@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '124'
-ht-degree: 65%
+source-wordcount: '121'
+ht-degree: 61%
 ---
 # メールの認証 {#verify-your-email}
 
@@ -41,4 +41,4 @@ ht-degree: 65%
 
 >[!NOTE]
 >
->確認用メールが届かない場合は、スパムフォルダーを確認してください。 存在しない場合は、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+>確認用メールが届かない場合は、スパムフォルダーを確認してください。 存在しない場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。

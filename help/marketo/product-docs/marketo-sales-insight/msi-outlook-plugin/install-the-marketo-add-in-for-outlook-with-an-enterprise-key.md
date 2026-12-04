@@ -14,14 +14,14 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '320'
-ht-degree: 92%
+source-wordcount: '317'
+ht-degree: 90%
 ---
 # エンタープライズキーを使用した [!DNL Outlook] 用 Marketo アドインのインストール {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-多くの場合、セールス担当者は自分のノート PC で管理者権限を持っておらず、IT チームがすべてのソフトウェアをリモートでインストールする責任を負います。 Outlook 用 Marketo アドインは、管理のセールスインサイトセクションで確認できるエンタープライズキーを使用して、この方法でインストールできます。 「エンタープライズキーを表示」ボタンが表示されない場合は、[Marketo サポート](https://nation.marketo.com/t5/Support/ct-p/Support)に問い合わせて有効にします。
+多くの場合、セールス担当者は自分のノート PC で管理者権限を持っておらず、IT チームがすべてのソフトウェアをリモートでインストールする責任を負います。 Outlook 用 Marketo アドインは、管理のセールスインサイトセクションで確認できるエンタープライズキーを使用して、この方法でインストールできます。 「エンタープライズキーを表示」ボタンが表示されない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)に問い合わせて有効にします。
 
 >[!PREREQUISITES]
 >

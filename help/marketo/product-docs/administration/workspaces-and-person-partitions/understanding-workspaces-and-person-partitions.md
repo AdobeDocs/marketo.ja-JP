@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 76%
+source-wordcount: '547'
+ht-degree: 74%
 ---
 # ワークスペースと人物パーティションについて {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 76%
 
 >[!CAUTION]
 >
->ワークスペースは、設定が複雑になる場合があります。 [Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)に連絡して、お客様に適しているかどうかを確認してください。
+>ワークスペースは、設定が複雑になる場合があります。 [Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)に連絡して、お客様に適しているかどうかを確認してください。
 
 ワークスペースは Marketo の別の領域で、プログラム、ランディングページ、メールなどのマーケティングアセットが格納されます。 複数のユーザーが使用できます。 各ユーザーは、1 つ以上のワークスペースにアクセスできます。
 
@@ -136,7 +136,7 @@ ht-degree: 76%
 
 ## 人物パーティション {#person-partitions}
 
-人物パーティションは、個別のデータベースのように動作します。 各パーティションには、重複排除したり他のパーティションと混在したりしない、独自の人物が存在します。 ビジネスの使用例で、同じ電子メールアドレスを持つ重複したレコードが必要な場合は、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+人物パーティションは、個別のデータベースのように動作します。 各パーティションには、重複排除したり他のパーティションと混在したりしない、独自の人物が存在します。 ビジネスの使用例で、同じ電子メールアドレスを持つ重複したレコードが必要な場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 人物パーティションを[ワークスペース](create-a-new-workspace.md)に割り当てるには、以下の設定に従います。
 

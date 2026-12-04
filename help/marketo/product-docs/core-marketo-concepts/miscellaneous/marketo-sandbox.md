@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 59%
-
+source-wordcount: '303'
+ht-degree: 58%
 ---
-
 # Marketo サンドボックス {#marketo-sandbox}
 
 Marketo Engage サンドボックスは、本番環境で実装する前にテスト目的で使用される追加のインスタンスです。
@@ -41,7 +39,7 @@ Marketo サンドボックスが実稼動インスタンスに既に同期され
 ## サンドボックスについて知っておくべきこと {#things-to-know-about-sandboxes}
 
 * ユーザーを追加する場合のプロセスは、[本番環境にユーザーを追加する](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-user.md#add-a-user)場合のプロセスと同じです。 既に Marketo ログインを持っている場合は、別のメールアドレスを使用する必要があります。
-* Marketo サンドボックスは空で始まりますが、本番稼働インスタンスと同じ機能を使用できます。
+* Marketo サンドボックスは初期状態では空ですが、本番稼働インスタンスと同じ機能を使用できます。
 * サンドボックスでプログラムを作成し、それを本番環境に移動する場合は、[プログラムの読み込み](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/import-a-program.md)を実行できます。
 * サンドボックスは調整されるので、実稼動インスタンスはテスト環境の影響を受けません。 1 回のキャンペーン実行で最大 20 通のメールを送信できます。
 
@@ -51,7 +49,7 @@ Marketo サンドボックスが実稼動インスタンスに既に同期され
 
 ## インスタンスコピー {#instance-copy}
 
-サポートケースを送信して、1 回限りのインスタンスコピーでサンドボックスに入力するようリクエストできます。 ただし、インスタンスコピーは&#x200B;_すべて_&#x200B;を引き継ぐわけではありません。 詳しくは、[Marketo サポート &#x200B;](https://nation.marketo.com/t5/Support/ct-p/Support)にお問い合わせください。
+サポートケースを送信して、1 回限りのインスタンスコピーによりサンドボックスをデータで満たすようリクエストできます。 ただし、インスタンスコピーは&#x200B;_すべて_&#x200B;を引き継ぐわけではありません。 詳しくは、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 >[!NOTE]
 >
