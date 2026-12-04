@@ -75,7 +75,7 @@ Marketo サンドボックスで Actions を有効にすると、以下の手順
 
 ## Salesforce サンドボックスとの互換性を持たせるためのアクションインスタンス変換のリクエスト {#request-your-actions-instance-be-converted}
 
-1. [Marketo Engage サポート ](https://experienceleague.adobe.com/support/v2/){target="_blank"}に連絡して、新しいSales Insight Actions インスタンスをSalesforce サンドボックスと互換性があるように設定するようにリクエストしてください。
+1. [Marketo Engage サポート &#x200B;](https://experienceleague.adobe.com/support/v2/){target="_blank"}に連絡して、新しいSales Insight Actions インスタンスをSalesforce サンドボックスと互換性があるように設定するようにリクエストしてください。
 
 1. toutapp.com/login ページの「Salesforce でログイン」ボタンを使用してログインし、すべてが正しく設定されていることをテストします。
 

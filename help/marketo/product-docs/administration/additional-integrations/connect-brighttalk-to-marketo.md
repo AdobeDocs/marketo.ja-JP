@@ -85,4 +85,4 @@ ht-degree: 52%
 
 1. 手順3から[!DNL BrightTALK] コネクタの設定画面に戻り、コピーして保存したすべての資格情報を入力します。
 
-資格情報が認証されると、[!DNL BrightTALK]がMarketoに正式に接続されました。 次の手順では、同期するデータフィールドを決定します。 それについてサポートが必要な場合は、[BrightTALK サポート ](https://www.brighttalk.com/){target="_blank"}にお問い合わせください。
+資格情報が認証されると、[!DNL BrightTALK]がMarketoに正式に接続されました。 次の手順では、同期するデータフィールドを決定します。 それについてサポートが必要な場合は、[BrightTALK サポート &#x200B;](https://www.brighttalk.com/){target="_blank"}にお問い合わせください。
