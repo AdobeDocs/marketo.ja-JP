@@ -47,7 +47,7 @@ E メール Designerは、従来のE メールエディターに代わる最新�
 
 +++E メールデザイナーへのアクセス方法を確認します。
 
-Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
+Email Designerにアクセスするには、Marketo Engage サブスクリプションを[Adobe Identity Management System （IMS） &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)に移行する必要があります。 お客様のアカウントがまだ移行されていない場合は、Adobe アカウントチーム（アカウントマネージャー）または[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 ### ユーザの追加 {#add-users}
 

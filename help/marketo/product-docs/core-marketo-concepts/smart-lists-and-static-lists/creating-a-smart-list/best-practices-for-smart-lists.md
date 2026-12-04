@@ -40,7 +40,7 @@ ht-degree: 76%
 >
 >**Marketo Engage ユーザーはそれぞれ異なります。** データベースが大きくなればなるほど、より多くの処理が行われます。 保存したアクティビティが多いほど、アクティビティの検索にかかる時間が長くなります。
 >
->動作が遅いと感じる場合は、以下のヒントを試してください。 問題が解決しない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせ下さい。
+>動作が遅いと感じる場合は、以下のヒントを試してください。 問題が解決しない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせ下さい。
 
 1. **履歴を制限する** - 履歴フィルター（アクティビティフィルター）は、リソースを最も多く消費し、時間のかかる操作の 1 つです。 使用する必要がある場合は、検索対象となるデータセットを減らせるよう、日付範囲をできるだけ短くするようにしてください。 また、日付範囲は保持期間に優先しません。 例：クエリ中のアクティビティに90日間の保持期間があり、「過去100日間」を選択した場合、過去90日間の結果のみが返されます。 アクティビティの保持期間[は、ここ](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}で確認できます。
 1. **ネストされたスマートリストを制限する** - 新しいスマートリストを作成する場合は、使用する「スマートリストのメンバー」フィルターの量を制限します。 これはスマートリストのネストと呼ばれ、参照される各スマートリストによって処理時間が長くなります。 代わりに、静的リストを参照するか、[セグメント化](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}を活用します。

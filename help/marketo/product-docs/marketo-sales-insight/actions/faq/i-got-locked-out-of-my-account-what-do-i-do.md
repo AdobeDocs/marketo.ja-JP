@@ -17,4 +17,4 @@ ht-degree: 59%
 ---
 # 自分のアカウントから締め出されました。 どうすればいいですか？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-現時点で、アカウントのロックを解除する唯一の方法は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/#)に問い合わせることです。
+現時点で、アカウントのロックを解除する唯一の方法は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja#)に問い合わせることです。

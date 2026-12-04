@@ -49,4 +49,4 @@ ht-degree: 72%
 
    >[!NOTE]
    >
-   >_プライマリ_&#x200B;ドメインをアカウントに追加したい場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)に問い合わせてください。
+   >_プライマリ_&#x200B;ドメインをアカウントに追加したい場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)に問い合わせてください。

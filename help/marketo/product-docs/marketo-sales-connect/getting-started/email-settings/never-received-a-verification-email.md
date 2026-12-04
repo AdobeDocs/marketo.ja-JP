@@ -22,4 +22,4 @@ ht-degree: 46%
 
 まず、迷惑メールフォルダーに振り分けられていないことを確認してください。
 
-そこでメールが見つからない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
+そこでメールが見つからない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。

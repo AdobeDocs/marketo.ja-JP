@@ -85,7 +85,7 @@ Marketo Engageが割り当てたデフォルトのトラッキングリンクで
 
 このプロセスが完了したら、マーケティングチームに通知します。
 
-`4` **SSL 証明書のプロビジョニングプロセスを開始するには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください。**
+`4` **SSL 証明書のプロビジョニングプロセスを開始するには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。**
 
 プロセスが完了するまでに最大で 3 営業日かかります。
 
@@ -295,7 +295,7 @@ DMARC には 2 種類のアライメント、つまり DKIM アライメント�
 
   * ブランドの Return-Path ドメインに対して DMARC を設定します
 
-* 専用IPを介してMarketo Engageからメールを送信しており、ブランド化されたリターンパスをまだ実装していない場合、または使用しているかどうかわからない場合は、[Adobe サポート &#x200B;](https://experienceleague.adobe.com/support/v2/){target="_blank"}でチケットを開いてください。
+* 専用IPを介してMarketo Engageからメールを送信しており、ブランド化されたリターンパスをまだ実装していない場合、または使用しているかどうかわからない場合は、[Adobe サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}でチケットを開いてください。
 
 * Marketo Engageから共有IP プールを介してメールを送信する場合は、信頼済みIPの対象となるかどうかを[ここで](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}適用して確認できます。 Marketo の信頼済み IP から送信するユーザには、ブランドの Return-Path が無料で提供されます。 このプログラムの承認を受けた場合は、Adobe サポートに連絡してブランディングした return-path を設定してください。&#x200B;
 

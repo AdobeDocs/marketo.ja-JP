@@ -52,7 +52,7 @@ Marketo Engageでカスタムフィールドを作成して、データを保存
 
    >[!NOTE]
    >
-   >_会社_&#x200B;オブジェクトは自分で選択できませんが、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}に連絡してリクエストできます。
+   >_会社_&#x200B;オブジェクトは自分で選択できませんが、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}に連絡してリクエストできます。
 
 1. 「_[!UICONTROL タイプ]_」フィールドを選択します。 これにより、Marketoのスマートリストおよびフォームでのレンダリング方法が変更されます。
 

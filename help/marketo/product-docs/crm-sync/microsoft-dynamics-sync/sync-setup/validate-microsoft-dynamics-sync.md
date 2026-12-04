@@ -26,7 +26,7 @@ ht-degree: 75%
 
 >[!CAUTION]
 >
->[!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
+>[!DNL Dynamics] 同期で多要素認証（MFA）を有効にしている場合、[!DNL Dynamics] が Marketo と正しく同期するには、無効にする必要があります。 詳細については、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 ## Marketo で同期検証を実行する {#run-validate-sync-in-marketo}
 

@@ -27,7 +27,7 @@ ht-degree: 81%
 
 >[!NOTE]
 >
->メールアドレスは表示専用に設定されています。 変更が必要な場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
+>メールアドレスは表示専用に設定されています。 変更が必要な場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。
 
 このセクションでは、パスワードを変更することもできます。 手順の概要はこのドキュメントで説明します。
 

@@ -58,11 +58,11 @@ Marketo のリードとアカウントの照合は Marketo [!UICONTROL ターゲ
 
 >[!NOTE]
 >
->Salesforce で LeanData を使用してリードとアカウントの照合を行う場合、Marketo にはそれらの照合結果を Marketo インスタンスと同期するための統合機能があります。 この機能を有効にするには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)に問い合わせてください。以下で LeanData の設定方法を説明します。
+>Salesforce で LeanData を使用してリードとアカウントの照合を行う場合、Marketo にはそれらの照合結果を Marketo インスタンスと同期するための統合機能があります。 この機能を有効にするには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)に問い合わせてください。以下で LeanData の設定方法を説明します。
 
 ## リードとアカウントの照合における LeanData の使用 {#using-leandata-for-lead-to-account-matching}
 
-[Marketo サポート](https://experienceleague.adobe.com/support/v2/)がお使いのアカウントで LeanData を有効にした後、以下の手順に従って設定します。
+[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)がお使いのアカウントで LeanData を有効にした後、以下の手順に従って設定します。
 
 1. Salesforce の左側のナビゲーションで、**[!UICONTROL セットアップホーム]**&#x200B;をクリックします。
 

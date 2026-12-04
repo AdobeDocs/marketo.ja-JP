@@ -21,7 +21,7 @@ ht-degree: 90%
 ---
 # エンタープライズキーを使用した [!DNL Outlook] 用 Marketo アドインのインストール {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-多くの場合、セールス担当者は自分のノート PC で管理者権限を持っておらず、IT チームがすべてのソフトウェアをリモートでインストールする責任を負います。 Outlook 用 Marketo アドインは、管理のセールスインサイトセクションで確認できるエンタープライズキーを使用して、この方法でインストールできます。 「エンタープライズキーを表示」ボタンが表示されない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)に問い合わせて有効にします。
+多くの場合、セールス担当者は自分のノート PC で管理者権限を持っておらず、IT チームがすべてのソフトウェアをリモートでインストールする責任を負います。 Outlook 用 Marketo アドインは、管理のセールスインサイトセクションで確認できるエンタープライズキーを使用して、この方法でインストールできます。 「エンタープライズキーを表示」ボタンが表示されない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)に問い合わせて有効にします。
 
 >[!PREREQUISITES]
 >

@@ -35,7 +35,7 @@ ht-degree: 53%
 
 >[!CAUTION]
 >
->ワークスペースと顧客パーティションは複雑になる場合があります。 設定のヘルプについては、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください。
+>ワークスペースと顧客パーティションは複雑になる場合があります。 設定のヘルプについては、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 

@@ -79,7 +79,7 @@ SSO はデフォルトで無効になっています。 SAML を有効にして�
 
    >[!NOTE]
    >
-   >**[!UICONTROL 管理者]**&#x200B;の下に&#x200B;**[!UICONTROL シングルサインオン]**&#x200B;が表示されない場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください。
+   >**[!UICONTROL 管理者]**&#x200B;の下に&#x200B;**[!UICONTROL シングルサインオン]**&#x200B;が表示されない場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。
 
 1. 「**[!UICONTROL SAML 設定]**」セクションで、「**[!UICONTROL 編集]**」をクリックします。
 

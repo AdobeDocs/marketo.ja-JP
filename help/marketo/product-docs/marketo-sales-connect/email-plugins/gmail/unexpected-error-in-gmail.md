@@ -26,4 +26,4 @@ ht-degree: 77%
 
 1. 切断後、「**[!UICONTROL Google に接続]**」をクリックします。
 
-   再接続したら、Gmail に戻ってページを更新し、メールの送信を再試行してください。 それでも問題が解決しない場合は、サポートチームに[チケットを送信](https://experienceleague.adobe.com/support/v2/)してください。
+   再接続したら、Gmail に戻ってページを更新し、メールの送信を再試行してください。 それでも問題が解決しない場合は、サポートチームに[チケットを送信](https://experienceleague.adobe.com/support/v2/?lang=ja)してください。

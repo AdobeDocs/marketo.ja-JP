@@ -27,7 +27,7 @@ ht-degree: 88%
 
 >[!PREREQUISITES]
 >
->* MSI アクションが Marketo Engage アカウントで有効になっていることをアドビのアカウントチーム（担当のアカウントマネージャー）に確認します（アカウントマネージャーがいない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください）。
+>* MSI アクションが Marketo Engage アカウントで有効になっていることをアドビのアカウントチーム（担当のアカウントマネージャー）に確認します（アカウントマネージャーがいない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください）。
 >* Marketo と Salesforce の同期を設定する必要があります。
 
 <table>

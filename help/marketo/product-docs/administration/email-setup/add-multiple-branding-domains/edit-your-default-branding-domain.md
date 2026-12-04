@@ -56,4 +56,4 @@ ht-degree: 49%
 
 >[!NOTE]
 >
->既存のSSLを更新または削除する必要がある場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/){target="_blank"}にお問い合わせください。
+>既存のSSLを更新または削除する必要がある場合は、[Marketo サポート &#x200B;](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にお問い合わせください。

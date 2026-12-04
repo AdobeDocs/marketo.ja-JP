@@ -32,7 +32,7 @@ ht-degree: 86%
 
 >[!IMPORTANT]
 >
->Adobe Connect によるインタラクティブウェビナーは、Adobe Connect へのビルトイン統合を備えた機能です。 インタラクティブウェビナーの使用には、追加の利用条件が適用されます。 契約を確認するか、[Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}に連絡して、その他の利用条件についてお問い合わせください。
+>Adobe Connect によるインタラクティブウェビナーは、Adobe Connect へのビルトイン統合を備えた機能です。 インタラクティブウェビナーの使用には、追加の利用条件が適用されます。 契約を確認するか、[Adobe](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}に連絡して、その他の利用条件についてお問い合わせください。
 
 ## インタラクティブウェビナーとは？ {#what-is-interactive-webinars}
 

@@ -36,7 +36,7 @@ ht-degree: 89%
 
 ## [!DNL Sales Connect] と [!DNL Highspot] の統合の有効化 {#enabling-the-sales-connect-and-highspot-integration}
 
-チームの [!DNL Highspot] 統合を有効にする場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/#)にお問い合わせください。
+チームの [!DNL Highspot] 統合を有効にする場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja#)にお問い合わせください。
 
 ## 統合の使用方法 {#how-to-use-the-integration}
 

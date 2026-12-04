@@ -63,7 +63,7 @@ ht-degree: 63%
    >
    >* プログラムの読み込みは、「プログラムの読み込み」権限が有効になっているロールを持つユーザのみが使用できます。 詳しくは、[ユーザーのロールと権限の管理](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}を参照してください。
    >
-   >* サンドボックスアカウントをライブサブスクリプションに接続するには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/){target="_blank"}にご連絡ください。
+   >* サンドボックスアカウントをライブサブスクリプションに接続するには、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja){target="_blank"}にご連絡ください。
 
 1. Marketo **[!UICONTROL サブスクリプション]**&#x200B;を選択してインポートするプログラムを選択します。 「**[!UICONTROL 次へ]**」をクリックします。
 

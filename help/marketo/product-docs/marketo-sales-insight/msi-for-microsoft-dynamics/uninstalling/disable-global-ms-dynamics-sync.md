@@ -37,4 +37,4 @@ ht-degree: 65%
 
    >[!NOTE]
    >
-   >インスタンスに「[!UICONTROL 同期を無効にする]」ボタンが表示されない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/)にお問い合わせください。
+   >インスタンスに「[!UICONTROL 同期を無効にする]」ボタンが表示されない場合は、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にお問い合わせください。

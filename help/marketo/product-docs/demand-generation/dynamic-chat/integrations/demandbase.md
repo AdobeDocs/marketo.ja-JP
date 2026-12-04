@@ -42,7 +42,7 @@ Demandbase ユーザは、Dynamic Chat でのダイアログターゲティン�
 
 1. 「_コピー_」アイコンを使用して、ページ下部の API トークン文字列をコピーします。
 
-1. [Marketo サポート](https://experienceleague.adobe.com/support/v2/)にチケットを送信し、API トークン文字列を指定して、Demandbase 統合を有効にします。
+1. [Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja)にチケットを送信し、API トークン文字列を指定して、Demandbase 統合を有効にします。
 
 >[!NOTE]
 >

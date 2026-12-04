@@ -18,4 +18,4 @@ ht-degree: 64%
 ---
 # 自分のアカウントから締め出されました。 どうすればいいですか？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-ログインの試行回数を超えると、アカウントがロックされます。 ロックを解除する方法については、[Marketo サポート](https://experienceleague.adobe.com/support/v2/#)にお問い合わせください。
+ログインの試行回数を超えると、アカウントがロックされます。 ロックを解除する方法については、[Marketo サポート](https://experienceleague.adobe.com/support/v2/?lang=ja#)にお問い合わせください。
