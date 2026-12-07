@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 1d6f9386d159d2a4b0b363d3a783de02aa68c4b6
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 57%
+source-wordcount: '193'
+ht-degree: 36%
 ---
 # ReST API で使用するカスタムサービスの作成 {#create-a-custom-service-for-use-with-rest-api}
 
@@ -42,49 +42,36 @@ ReST APIを介してMarketoと統合する場合は、カスタムサービス�
 ## カスタムサービスの作成 {#create-custom-service}
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
+1. **[!UICONTROL LaunchPoint]**.をクリックします。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-1.png)
 
-1. **[!UICONTROL LaunchPoint]**.をクリックします。
+1. 「**[!UICONTROL 新規]**」を選択し、次に「**[!UICONTROL 新規サービス]**」を選択します。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-2.png)
 
-1. 「**[!UICONTROL 新規]**」を選択し、次に「**[!UICONTROL 新規サービス]**」を選択します。
+1. **[!UICONTROL 表示名]**&#x200B;を入力し、サービスの&#x200B;**[!UICONTROL カスタム]**&#x200B;を選択し、**[!UICONTROL 説明]**&#x200B;を入力し、**[!UICONTROL APIのみユーザー]** [以前に作成した](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)を選択します。 終了したら、「**[!UICONTROL 作成]**」をクリックします。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
-1. サービスの「**[!UICONTROL 表示名]**」を入力します。 **[!UICONTROL 先ほど作成した]**「[API 専用ユーザー](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)」を選択します。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
-
-1. 「**[!UICONTROL 作成]**」をクリックします。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
-
-   これでサービスが作成されました。 アクセス用に提供する資格情報を取得します。
+   これでサービスが作成されました。 アクセスを提供するために必要な資格情報を取得します。
 
 ## API アクセスの資格情報 {#credentials-for-api-access}
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
-
 1. **[!UICONTROL LaunchPoint]**.をクリックします。
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-7.png)
-
 1. 上記で作成したカスタム [!UICONTROL LaunchPoint] サービスの「**[!UICONTROL 詳細を表示]**」をクリックします。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-8.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
 
 1. 「**[!UICONTROL トークンを取得]**」をクリックします。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-9.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
 
-1. 接続を確立する担当者に、**[!UICONTROL クライアント ID]**、**[!UICONTROL クライアントシークレット]**、**[!UICONTROL 許可されたユーザー]**、**[!UICONTROL トークン]**&#x200B;を提供します。
+1. **[!UICONTROL クライアント ID]**、**[!UICONTROL クライアント秘密鍵]**、**[!UICONTROL 許可ユーザー]**、および&#x200B;**[!UICONTROL トークン]**&#x200B;をコピーして保存し、接続の確立を担当する担当者に提供します。
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-10.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
 
 >[!CAUTION]
 >
->この情報はデータへのアクセスを提供するので、共有しないでください。
+>この情報はデータへのアクセスを提供するため、他の人と共有しないでください。
