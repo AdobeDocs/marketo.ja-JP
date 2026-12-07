@@ -65,4 +65,4 @@ Audience Manager、B2B CDP Marketo コネクタ、[!DNL Dynamic Chat]などの�
 
 1. _まだ_&#x200B;にログインしていない場合、新しいタブまたはウィンドウにポップアップが表示されます。 アドビ組織にログインします（このアクションで組織アクセスが検証されます）。
 
-オーディエンスデータを[共有](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"}するか、Adobe Experience Cloudから[ オーディエンスを同期](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}できます。
+オーディエンスデータを[共有](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"}するか、Adobe Experience Cloudから[&#x200B; オーディエンスを同期](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}できます。
