@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
 source-wordcount: '140'
 ht-degree: 85%
@@ -30,8 +30,6 @@ ht-degree: 85%
 >**管理者権限が必要**
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
-
-   ![](assets/create-an-allowlist-for-ip-based-api-access-1.png)
 
 1. 「**[!UICONTROL Web サービス]**」をクリックします。
 

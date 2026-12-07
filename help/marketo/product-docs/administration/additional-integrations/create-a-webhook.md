@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 78%
+source-wordcount: '226'
+ht-degree: 76%
 ---
 # [!DNL Webhook] の作成 {#create-a-webhook}
 
@@ -32,19 +32,15 @@ ht-degree: 78%
 
 1. マイMarketoで、**[!UICONTROL 管理者]**&#x200B;をクリックします。
 
-   ![](assets/create-a-webhook-1.png)
-
 1. 「**[!UICONTROL Webhook]**」をクリックします。
 
-   ![](assets/create-a-webhook-2.png)
+   ![](assets/create-a-webhook-1.png)
 
 1. 「**[!UICONTROL 新規 Webhook]**」をクリックします。
 
-   ![](assets/create-a-webhook-3.png)
+   ![](assets/create-a-webhook-2.png)
 
 1. [!DNL Webhook] に名前を付けて、設定します。
-
-   ![](assets/create-a-webhook-4.png)
 
    >[!NOTE]
    >
@@ -60,9 +56,9 @@ ht-degree: 78%
 
    * **[!UICONTROL リクエストタイプ]**：使用する HTTP メソッド（DELETE、GET、PATCH、POST、PUT）を選択します。
 
-1. 「**[!UICONTROL 作成]**」をクリックします。
+1. Webhookが設定されたら、**[!UICONTROL 作成]**&#x200B;をクリックします。
 
-   ![](assets/create-a-webhook-5.png)
+   ![](assets/create-a-webhook-3.png)
 
 >[!NOTE]
 >
