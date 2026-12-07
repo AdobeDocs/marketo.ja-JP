@@ -47,7 +47,7 @@ Audience Manager、B2B CDP Marketo コネクタ、[!DNL Dynamic Chat]などの�
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-3.png)
 
-1. [Adobe IMS組織ID](https://experienceleague.adobe.com/docs/control-panel/using/faq.html){target="_blank"}）を入力し、**[!UICONTROL OK]**&#x200B;をクリックします。
+1. [Adobe IMS組織ID](https://experienceleague.adobe.com/docs/control-panel/using/faq.html?lang=ja){target="_blank"}）を入力し、**[!UICONTROL OK]**&#x200B;をクリックします。
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-4.png)
 
