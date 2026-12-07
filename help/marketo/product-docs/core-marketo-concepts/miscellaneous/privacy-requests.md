@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 371
+source-wordcount: '371'
 ht-degree: 77%
-
 ---
-
 # プライバシーリクエスト {#privacy-requests}
 
 このドキュメントでは、Privacy ServiceUI および Privacy Service API を介して Marketo Engage に送信できる個々のデータプライバシーリクエストの管理の概要を説明します。
@@ -24,11 +22,11 @@ ht-degree: 77%
 >
 >Marketo Engage 用に Privacy Service UI または API を通じて送信されたプライバシーリクエストは、次に示す場合にのみ適用されます。
 >
->* Adobe Identity Management システムにオンボーディングした Marketo Engage ユーザ
+>* Adobe ID 管理システムにオンボーディングした Marketo Engage ユーザ
 >
 >**- または -**
 >
->* Marketo Engageを使用しているユーザーは、既にAdobe Identity Managementシステム上にある別のExperience Cloud製品（RT-CDP、B2B、B2P Editions、Audience Managerなど）を使用しています。
+>* Marketo Engage ユーザーは、既にAdobe Identity Management システム上にある別のExperience Cloud製品（RT-CDP、B2BおよびB2P Editions、Audience Managerなど）を使用しています。
 
 消費者データにアクセスして Marketo Engage から削除する個々のリクエストを送信するには、次の 2 つの方法があります。
 
@@ -39,12 +37,12 @@ ht-degree: 77%
 
 ## Marketo Engage のリクエストを送信するために必要な設定 {#required-setup-to-send-requests-for-marketo-engage}
 
-データのアクセスおよび削除をリクエストして Marketo Engage を実行するには、次の操作をおこなう必要があります。
+Marketo Engage のデータに対してアクセスおよび削除のリクエストを行うには、次の操作を行う必要があります。
 
 1. 以下を特定します。
 
    a. IMS Org ID<br/>
-b. アクションを実行するユーザーの電子メールアドレス
+   b. アクションを実行するユーザーの電子メールアドレス
 
    IMS 組織 ID は、24 文字の英数字から成る文字列で、末尾に @AdobeOrg が付きます。 マーケティング部門または社内のAdobe システム管理者が組織のIMS組織IDを知らない場合は、Adobe サポート（`gdprsupport@adobe.com`）にお問い合わせください。 Privacy API にリクエストを送信するには、IMS 組織 ID が必要です。
 
@@ -61,9 +59,9 @@ b. アクションを実行するユーザーの電子メールアドレス
 
 * &quot;action&quot;：**access** または **delete** のいずれか
 * “userIDs”：
-   * &quot;namespace&quot;: **電子メール**
-   * “type”：**standard**
-   * &quot;value&quot;：`<Data Subject's Email Address>`
+  * &quot;namespace&quot;: **電子メール**
+  * “type”：**standard**
+  * &quot;value&quot;：`<Data Subject's Email Address>`
 
 “include”：
 
@@ -71,7 +69,7 @@ b. アクションを実行するユーザーの電子メールアドレス
 
 “regulation”：
 
-* **gdpr、**、**ccpa**、**pdpa**、**lgpd_bra**&#x200B;**nzpa_nzl** のいずれか（リクエストに適用されるプライバシー規則）
+* **gdpr、**、**ccpa**、**pdpa**、**lgpd_bra****nzpa_nzl** のいずれか（リクエストに適用されるプライバシー規則）
 
 ## 例 1：GDPR 削除リクエスト {#gdpr-delete-request}
 

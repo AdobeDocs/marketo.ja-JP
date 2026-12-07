@@ -69,7 +69,7 @@ ht-degree: 88%
 
 >[!NOTE]
 >
->[Adobe Identity Management システム（IMS）](/help/marketo/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.md){target="_blank"}にオンボードされた Marketo Engage サブスクリプションにのみ適用されます。 サブスクリプションに Adobe IMS がまだオンボードされていない場合は、Marketo Engage／管理者／ユーザー＆ロールで、[従来のユーザーロールと権限のエクスペリエンス](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}に進みます。
+>[Adobe ID 管理システム（IMS）](/help/marketo/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview.md){target="_blank"}にオンボードされた Marketo Engage サブスクリプションにのみ適用されます。 サブスクリプションに Adobe IMS がまだオンボードされていない場合は、Marketo Engage／管理者／ユーザー＆ロールで、[従来のユーザーロールと権限のエクスペリエンス](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}に進みます。
 
 <table>
  <tbody>

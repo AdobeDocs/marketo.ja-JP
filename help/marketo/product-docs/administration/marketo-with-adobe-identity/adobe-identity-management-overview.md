@@ -25,7 +25,7 @@ ht-degree: 59%
 ---
 # Adobe Identity Management の概要 {#adobe-identity-management-overview}
 
-すべての新しい Adobe Marketo Engage サブスクリプション（2023年7月31日（PT）以降）は、Adobe Identity Management システムと統合されます。
+すべての新しい Adobe Marketo Engage サブスクリプション（2023年7月31日（PT）以降）は、Adobe ID 管理システムと統合されます。
 
 Adobe Identity にオンボードされたサブスクリプションの場合、Adobe Admin Console がユーザ管理に使用されます。 シングルサインオンなどのID関連の概念も、Admin Consoleで管理されます。
 
@@ -34,7 +34,7 @@ Adobe Identity にオンボードされたサブスクリプションの場合�
 
 >[!NOTE]
 >
->シングルサインオンを導入する場合、サブスクリプションがAdobe組織でSSOを実装せずにAdobe Identityにオンボーディングされている場合は、[Marketo サポート &#x200B;](https://nation.marketo.com/){target="_blank"}にチケットを送信し、トピックを「Marketo Admin Console版、SSOを実装」に指定します。
+>シングルサインオンを導入する場合、サブスクリプションがAdobe組織でSSOを実装せずにAdobe Identityにオンボーディングされている場合は、[Marketo サポート ](https://nation.marketo.com/){target="_blank"}にチケットを送信し、トピックを「Marketo Admin Console版、SSOを実装」に指定します。
 
 ## プロファイルレベル {#profile-levels}
 

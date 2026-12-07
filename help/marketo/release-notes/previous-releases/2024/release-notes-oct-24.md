@@ -49,7 +49,7 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
 
 ## 標準リリースサイクルの機能 {#standard-release-cycle-features}
 
-以下の機能は標準リリースサイクルに該当し、リリースは **2024年10月4日**（PT）から開始し、その次の週から残りの機能が段階的にロールアウトされます。 リリースの機能と日付は変更される場合があります。 各機能のステータスは、その機能の横に表示されている情報を確認してください。
+以下の機能は標準リリースサイクルに該当し、リリースは **2024年10月4日**（PT）から開始し、その次の週から残りの機能が段階的にロールアウトされます。 リリースの機能と日付は変更される場合があります。 各機能のステータスは、その機能の横に表示されている情報を確認してください。&#x200B;
 
 <table style="table-layout:auto">
  <tbody>
@@ -81,7 +81,7 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
   </tr>
   </tr>
    <tr>
-   <td><strong>ナビゲーションパネルの「マイアカウント」ボタン</strong>：Adobe Identity Management システムに移行したユーザは、左側のナビゲーションパネルの新しい「マイアカウント」ボタンを使用して、タイムゾーンの設定とサブスクリプションの詳細にアクセスできます。</td>
+   <td><strong>ナビゲーションパネルの「マイアカウント」ボタン</strong>：Adobe ID 管理システムに移行したユーザは、左側のナビゲーションパネルの新しい「マイアカウント」ボタンを使用して、タイムゾーンの設定とサブスクリプションの詳細にアクセスできます。</td>
    <td>リリース</td>
    <td>該当なし</td>
   </tr>
@@ -119,7 +119,7 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
 
 * **一括抽出API アップデート**：一括抽出APIでcolumnHeaderNames オプションに関する問題を修正しました。これにより、書き出されたファイルでカスタム列ヘッダー名を指定できます。 以前は、非ASCII文字を含む列ヘッダー名が破損する可能性がありました。
 
-* **Rest API access_token パラメーターの非推奨化**: Marketo REST API呼び出しの認証に使用される「access_token」クエリパラメーターは非推奨化されており、2026年3月31日以降は使用できなくなります。 すべての新規および既存の統合は、「Authorization」ヘッダーを使用して REST API 呼び出しを認証する必要があります [&#x200B; 詳しくは、こちらを参照 &#x200B;](https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/rest/authentication#using-an-access-token)。
+* **Rest API access_token パラメーターの非推奨化**: Marketo REST API呼び出しの認証に使用される「access_token」クエリパラメーターは非推奨化されており、2026年3月31日以降は使用できなくなります。 すべての新規および既存の統合は、「Authorization」ヘッダーを使用して REST API 呼び出しを認証する必要があります [ 詳しくは、こちらを参照 ](https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/rest/authentication#using-an-access-token)。
 
 * **QR コードの廃止**：2024年10月4日（PT）に、プッシュ通知およびアプリ内メッセージアセットで使用する QR コード機能が廃止される予定です。 これには、新しいテストデバイス用の QR コードの使用や、QR コードを使用した新しいアセットの作成が含まれます。 使用頻度の低い機能を廃止することで、そのリソースを Marketo Engage の全体的なメンテナンスに再割り当てできます。
 
