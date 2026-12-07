@@ -436,7 +436,7 @@ Adobe Experience Platform（AEP）も使用している Marketo Engage の顧客
   </tbody>
 </table>
 
-* **Adobe Privacy Service の統合**：Privacy Service と調和し、Experience Cloud 製品全体のデータプライバシー規制へのコンプライアンスを自動化します。 現在、このサービスは、Adobe Identity Management システムにオンボーディングした Marketo Engage のお客様のみが利用できます。
+* **Adobe Privacy Service の統合**：Privacy Service と調和し、Experience Cloud 製品全体のデータプライバシー規制へのコンプライアンスを自動化します。 現在、このサービスは、Adobe ID 管理システムにオンボーディングした Marketo Engage のお客様のみが利用できます。
 
 <table>
   <tr>

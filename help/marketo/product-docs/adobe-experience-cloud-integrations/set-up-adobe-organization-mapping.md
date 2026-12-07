@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 247
+source-wordcount: '247'
 ht-degree: 71%
-
 ---
-
 # アドビ組織マッピングの設定 {#set-up-adobe-organization-mapping}
 
 Audience Manager、B2B CDP Marketo コネクタ、[!DNL Dynamic Chat]などのアドビアプリケーションと同期するには、まず Marketo Engage で Adobe IMS 組織の資格情報を入力する必要があります。
@@ -35,7 +33,7 @@ Audience Manager、B2B CDP Marketo コネクタ、[!DNL Dynamic Chat]などの�
 
 >[!IMPORTANT]
 >
->Adobe Business Platform と Identity Management システムにオンボードされているユーザの場合、サブスクリプションに関連付けられた組織 ID は既に入力されており、読み取り専用フィールドになっています。 そのため、この記事の手順は当てはまりません。
+>Adobe Business Platform と ID 管理システムにオンボードされているユーザの場合、サブスクリプションに関連付けられた組織 ID は既に入力されており、読み取り専用フィールドになっています。 そのため、この記事の手順は当てはまりません。
 
 1. Marketo で、「**[!UICONTROL 管理者]**」をクリックします。
 
@@ -63,8 +61,8 @@ Audience Manager、B2B CDP Marketo コネクタ、[!DNL Dynamic Chat]などの�
 
    >[!IMPORTANT]
    >
-   >セキュリティ上の理由から、マッピング先のアドビ組織の組織管理者である必要があります。 そうでない場合、アクションは失敗します。 また、アドビユーザと Marketo ユーザは、ログイン時に同じメールアドレスを使用する必要があります。
+   >セキュリティ上の理由から、マッピング先のアドビ組織の組織管理者である必要があります。 そうでない場合、アクションは失敗します。 また、アドビユーザーと Marketo ユーザーは、ログイン時に同じメールアドレスを使用する必要があります。
 
 1. _まだ_&#x200B;にログインしていない場合、新しいタブまたはウィンドウにポップアップが表示されます。 アドビ組織にログインします（このアクションで組織アクセスが検証されます）。
 
-Adobe Experience Cloudから[&#x200B; オーディエンスデータを](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"}様と共有したり、[&#x200B; オーディエンスを同期](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}したりできるようになりました。
+オーディエンスデータを[共有](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"}するか、Adobe Experience Cloudから[&#x200B; オーディエンスを同期](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}できます。

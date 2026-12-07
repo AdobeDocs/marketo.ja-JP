@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: 2cfe050fe4844f44815b9842cffafa4c1eb37c13
 workflow-type: tm+mt
-source-wordcount: 268
+source-wordcount: '268'
 ht-degree: 48%
-
 ---
-
 # プライバシー管理 {#privacy-management}
 
 Marketo Engage は、プライバシー規制を遵守するのに役立つ一連のツールを提供しています。
