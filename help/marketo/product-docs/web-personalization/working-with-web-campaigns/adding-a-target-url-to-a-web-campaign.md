@@ -68,7 +68,7 @@ ht-degree: 89%
 >
 >* ダイアログおよびウィジェット web キャンペーンでは任意のページとワイルドカード（&#42;）オプションを使用できます。
 >* 高度なユースケースでは、In Zone web キャンペーンで URL パスの末尾にワイルドカードを使用できます。 例：[www.marketo.com/software/personalization/*](https://www.marketo.com/software/web-personalization/)
->* URL では大文字と小文字が区別されます
+>* URL では大文字と小文字を区別します
 
 ## In Zone web キャンペーン用のターゲット URL の追加 {#adding-a-target-url-for-in-zone-web-campaigns}
 

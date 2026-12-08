@@ -33,7 +33,7 @@ Marketo メール構文は、テンプレートと個々のメールでのみ機
 
 >[!CAUTION]
 >
->Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字が区別されます。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
+>Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字を区別します。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
 
 ## 要素 {#elements}
 
@@ -116,7 +116,7 @@ class=&quot;mktoText&quot;構文を使用してリッチテキスト要素を指
 
 例:
 
-`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com/jp"> <a><img style="border:10px solid red;"></a> </div>`
+`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com"> <a><img style="border:10px solid red;"></a> </div>`
 
 ### オプション 2 - \&lt;img\> の使用 {#option-use-an-img}
 
@@ -138,7 +138,7 @@ class=&quot;mktoText&quot;構文を使用してリッチテキスト要素を指
 
 ## スニペット {#snippets}
 
-地域をスニペットとして定義すると、エンドユーザーは、この地域に挿入する承認済みの[&#x200B; スニペット &#x200B;](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/add-a-snippet-to-an-email.md)を選択できます。 リッチテキスト要素は、メールエディター内からスニペットに変換できますが、特に領域をスニペットとして定義する場合は、リッチテキストに変換できません。 `<div>` を class=”mktoSnippet” と使用して、スニペット領域を指定できます。
+地域をスニペットとして定義すると、エンドユーザーは、この地域に挿入する承認済みの[ スニペット ](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/add-a-snippet-to-an-email.md)を選択できます。 リッチテキスト要素は、メールエディター内からスニペットに変換できますが、特に領域をスニペットとして定義する場合は、リッチテキストに変換できません。 `<div>` を class=”mktoSnippet” と使用して、スニペット領域を指定できます。
 
 必須の属性
 
@@ -366,7 +366,7 @@ class=&quot;mktoText&quot;構文を使用してリッチテキスト要素を指
 
 >[!NOTE]
 >
->Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字が区別されます。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
+>Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字を区別します。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
 
 ## コンテナ {#containers}
 
