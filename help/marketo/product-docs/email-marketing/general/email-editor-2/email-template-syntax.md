@@ -33,7 +33,7 @@ Marketo メール構文は、テンプレートと個々のメールでのみ機
 
 >[!CAUTION]
 >
->Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字が区別されます。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
+>Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字を区別します。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
 
 ## 要素 {#elements}
 
@@ -366,7 +366,7 @@ class=&quot;mktoText&quot;構文を使用してリッチテキスト要素を指
 
 >[!NOTE]
 >
->Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字が区別されます。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
+>Marketo 構文（mktoModule、mktoContainer、mktoText）を含むクラス値では、大文字と小文字を区別します。 カスタム属性名（mktoimgwidth、mktoname）は使用できません。
 
 ## コンテナ {#containers}
 

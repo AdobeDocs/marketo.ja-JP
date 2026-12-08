@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 20b0f080c35bf826a85f78f7e96d239788a9fc8a
 workflow-type: tm+mt
-source-wordcount: '621'
+source-wordcount: '615'
 ht-degree: 90%
 ---
 # 人物のリストのインポート {#import-a-list-of-people}
