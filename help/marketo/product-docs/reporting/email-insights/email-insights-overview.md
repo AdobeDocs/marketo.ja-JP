@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 234
-ht-degree: 88%
-
+source-wordcount: '237'
+ht-degree: 89%
 ---
-
 # メールインサイトの概要 {#email-insights-overview}
 
 **[!UICONTROL メールインサイト]**&#x200B;では、メールマーケターが履歴データから強力なインサイトを引き出すことができます。 メールインサイトは独立しつつ関連性のある 2 つのセクション（[!UICONTROL アナリティクス]と[!UICONTROL 送信]）で構成されています。
@@ -43,7 +41,7 @@ ht-degree: 88%
 
 **フィルター**
 
-高度な[フィルター](/help/marketo/product-docs/reporting/email-insights/filtering-in-email-insights.md)を使用して、オーディエンス、コンテンツ、プラットフォーム別に結果を分析します。 同じフィルターが、[!UICONTROL アナリティクス]と[!UICONTROL 送信]のどちらにも適用されます。
+高度な[フィルター](/help/marketo/product-docs/reporting/email-insights/filtering-in-email-insights.md)を使用して、オーディエンス、コンテンツ、プラットフォーム別に結果を分類します。 同じフィルターが、[!UICONTROL アナリティクス]と[!UICONTROL 送信]のどちらにも適用されます。
 
 ![](assets/filter.png)
 
