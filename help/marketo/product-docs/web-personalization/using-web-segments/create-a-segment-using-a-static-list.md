@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '191'
-ht-degree: 84%
+source-wordcount: '242'
+ht-degree: 66%
 ---
 # 静的リストを使用したセグメントの作成 {#create-a-segment-using-a-static-list}
 
 いずれかの Marketo [静的リスト](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md)にあるかないかに基づき、既知の web 訪問者をウェブサイト訪問時にセグメント化します。
+
+>[!IMPORTANT]
+>
+>静的リストメンバーシップ同期は共有リソースです。 同期は10分ごとに実行するようにスケジュールされていますが、メンバーシップの変更がRTPに表示されるまでに最大12時間かかる場合があります。 その結果、Marketoの静的リストにユーザーを追加または削除しても、RTPにユーザーがすぐに表示されない場合があります。
 
 1. 「**[!UICONTROL セグメント]**」に移動します。
 
