@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Adobe Dynamic Chat 専用のリリースノートについて詳しくは、[こ
    <th style="width:25%">ドキュメント</th>
   </tr>
   <tr>
-   <td><strong>個人レベルでの電子メールトラッキング </strong>：個人レベルの電子メールトラッキングの上書きにより、個人の電子メールの開封とクリックのトラッキングを制御できます。同意とプライバシーの要件をサポートします。</td>
+   <td><strong>個人レベルでの電子メールトラッキング </strong>：個人レベルの電子メールトラッキングの上書きにより、個人の電子メールの開封とクリックのトラッキングを制御でき、同意とプライバシー要件をサポートします。</td>
    <td>リリース</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">個人レベルでのメール追跡</a></td>
   </tr>
